@@ -2356,3 +2356,27 @@ body,
   max-height: none !important;
   filter: drop-shadow(0 2px 8px rgba(0, 18, 40, .38)) !important;
 }
+
+.eyebrow,
+.sector-panel__eyebrow,
+.inner-hero__mark,
+.product-reel__eyebrow,
+.product-reel__count,
+.product-reel__category,
+.product-reel__visual-index,
+.product-detail__hero-category,
+.product-detail__context-visual figcaption,
+.company-story__image figcaption,
+.company-story__gallery-item figcaption,
+.about-gallery figure figcaption,
+.process-section__foot,
+.applications-section__note,
+.application-panel__number,
+.product-feature-showcase__count,
+.not-found-scene__map-caption,
+.not-found-scene__serial {
+  display: none !important;
+}
+
+.inner-hero__content { margin-top: 0; }
+.product-reel__copy h2 { margin-top: 0; }
