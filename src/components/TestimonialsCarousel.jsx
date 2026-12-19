@@ -3,6 +3,7 @@ import './TestimonialsCarousel.css';
 
 export function TestimonialsCarousel({ testimonials }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [direction, setDirection] = useState('next');
   const swipeStartX = useRef(null);
   const activeTestimonial = testimonials[activeIndex];
   const previousIndex = (activeIndex - 1 + testimonials.length) % testimonials.length;
@@ -11,17 +12,25 @@ export function TestimonialsCarousel({ testimonials }) {
   useEffect(() => {
     if (testimonials.length < 2) return undefined;
     const timer = window.setTimeout(() => {
+      setDirection('next');
       setActiveIndex((index) => (index + 1) % testimonials.length);
     }, 5000);
     return () => window.clearTimeout(timer);
   }, [activeIndex, testimonials.length]);
 
   const showPrevious = () => {
+    setDirection('previous');
     setActiveIndex((index) => (index - 1 + testimonials.length) % testimonials.length);
   };
 
   const showNext = () => {
+    setDirection('next');
     setActiveIndex((index) => (index + 1) % testimonials.length);
+  };
+
+  const showTestimonial = (index) => {
+    setDirection(index === nextIndex ? 'next' : 'previous');
+    setActiveIndex(index);
   };
 
   const handlePointerEnd = (event) => {
@@ -34,6 +43,19 @@ export function TestimonialsCarousel({ testimonials }) {
   };
 
   if (!activeTestimonial) return null;
+
+  const cards = testimonials.length === 2
+    ? [
+        { item: activeTestimonial, index: activeIndex, position: 'active' },
+        direction === 'previous'
+          ? { item: testimonials[previousIndex], index: previousIndex, position: 'previous' }
+          : { item: testimonials[nextIndex], index: nextIndex, position: 'next' },
+      ]
+    : [
+        { item: testimonials[previousIndex], index: previousIndex, position: 'previous' },
+        { item: activeTestimonial, index: activeIndex, position: 'active' },
+        { item: testimonials[nextIndex], index: nextIndex, position: 'next' },
+      ];
 
   return (
     <div className="testimonial-carousel" aria-label="Client testimonials">
@@ -53,11 +75,7 @@ export function TestimonialsCarousel({ testimonials }) {
           if (event.key === 'ArrowRight') showNext();
         }}
       >
-        {[
-          { item: testimonials[previousIndex], index: previousIndex, position: 'previous' },
-          { item: activeTestimonial, index: activeIndex, position: 'active' },
-          { item: testimonials[nextIndex], index: nextIndex, position: 'next' },
-        ].map(({ item, index, position }) => (
+        {cards.map(({ item, index, position }) => (
           <article
             className={`testimonial-card testimonial-carousel__card testimonial-carousel__card--${position}`}
             key={item.name}
@@ -88,7 +106,7 @@ export function TestimonialsCarousel({ testimonials }) {
               type="button"
               aria-label={`Show testimonial ${index + 1}`}
               aria-current={index === activeIndex ? 'true' : undefined}
-              onClick={() => setActiveIndex(index)}
+              onClick={() => showTestimonial(index)}
             />
           ))}
         </div>
