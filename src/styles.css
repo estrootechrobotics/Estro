@@ -76,6 +76,8 @@ a { color: inherit; }
 .site-nav__links .site-nav__product-dropdown a::after { display: none; }
 .site-nav__links .site-nav__product-dropdown a:hover { color: var(--electric); background: rgba(1, 169, 243, .07); }
 .site-nav__product-dropdown a > span { display: grid; gap: 5px; }
+.site-nav__product-group + .site-nav__product-group { margin-top: 5px; padding-top: 7px; border-top: 1px solid rgba(4, 43, 94, .1); }
+.site-nav__product-group h2 { margin: 4px 12px 2px; color: #718590; font-size: 8px; font-weight: 700; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
 .site-nav__product-dropdown b { font-size: 11px; font-weight: 700; letter-spacing: .015em; }
 .site-nav__product-dropdown small { color: #718590; font-size: 8px; font-weight: 500; letter-spacing: .01em; }
 .site-nav__product-dropdown i { color: var(--electric); font-size: 13px; font-style: normal; transition: transform .18s ease; }
@@ -1610,6 +1612,11 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
 .product-detail__faq-list details[open] summary::after { transform: rotate(45deg); color: #fff; background: var(--electric); }
 .product-detail__faq-list details > p { max-width: 640px; margin: -2px 38px 18px 0; color: #637782; font-size: .72rem; line-height: 1.8; }
 .product-detail__faq-list summary:focus-visible { outline: 2px solid var(--electric); outline-offset: 3px; }
+.product-testimonial { padding-block: 22px 46px; }
+.product-testimonial blockquote { max-width: 850px; margin: 0 auto; padding: 28px; border-left: 2px solid var(--electric); background: #f4f9fb; }
+.product-testimonial blockquote > p { margin: 0 0 20px; color: #526873; font-size: .84rem; line-height: 1.85; }
+.product-testimonial blockquote footer { display: flex; flex-direction: column; gap: 4px; color: var(--navy); font-size: .7rem; }
+.product-testimonial blockquote footer span { color: #637782; }
 
 @media (max-width: 900px) {
   .product-detail__hero { min-height: 790px; }
@@ -2331,6 +2338,21 @@ body,
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
 }
 .product-detail__hero-brand span { display: none !important; }
-.product-detail__hero-brand img { object-position: center !important; }
+.product-detail__hero-brand img {
+  object-position: center !important;
+  filter: brightness(0) invert(1) drop-shadow(0 2px 8px rgba(0, 18, 40, .38)) !important;
+}
+.product-detail--borevue .product-detail__hero-brand img {
+  width: 100% !important;
+  max-height: none !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 18, 40, .38)) !important;
+}

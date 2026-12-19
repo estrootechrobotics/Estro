@@ -6,7 +6,7 @@ import { SiteHeader } from './components/SiteHeader';
 import { ContactEnquiryProvider } from './components/ContactEnquiry';
 import { HomePage } from './pages/HomePage';
 import { ProductDetailPage } from './pages/ProductDetailPage';
-import { AboutPage, CareersPage, ContactPage, NotFoundPage, ResourcesPage, ResourceCategoryPage, ResourceArticlePage } from './pages/CompanyPages';
+import { AboutPage, CareersPage, ContactPage, NotFoundPage, ResourcesPage, ResourceCategoryPage, ResourceArticlePage, ServicesPage } from './pages/CompanyPages';
 function MotionObserver() {
     const { pathname } = useLocation();
     useEffect(() => {
@@ -40,26 +40,31 @@ function RouteMetadata() {
         const pageName = location.pathname.split('/').filter(Boolean).at(-1)?.replaceAll('-', ' ')
             .split(' ').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
         const titles = {
-            '/products/robad': 'RobAd', '/products/rob-ad': 'RobAd',
-            '/products/robad-lite': 'RobAd Lite', '/products/rob-ad-lite': 'RobAd Lite',
-            '/products/borevue': 'BoreVue',
-            '/404': 'Page Not Found',
+            '/products/robad': 'RobAd | In-Store Marketing Robot for Retail Brands | Estro Tech', '/products/rob-ad': 'RobAd | In-Store Marketing Robot for Retail Brands | Estro Tech',
+            '/products/robad-lite': 'RobAd Lite | Shelf-Level Marketing Device | Estro Tech', '/products/rob-ad-lite': 'RobAd Lite | Shelf-Level Marketing Device | Estro Tech',
+            '/products/borevue': 'BoreVue | Smart Manhole Monitoring System | Estro Tech',
+            '/products/mamba': 'G Mamba | AI Pipeline Inspection Robot | Estro Tech',
+            '/about': 'About Estro Tech Robotics | Robotics Startup in Kerala',
+            '/services': 'Robotics and IoT Solutions | Embedded and AI | Estro Tech',
+            '/contact': 'Contact Estro Tech Robotics | Robotics Company in Thrissur',
+            '/404': 'Page Not Found | Estro Tech',
         };
         const knownRoutes = new Set([
             '/products/robad', '/products/rob-ad', '/products/robad-lite', '/products/rob-ad-lite',
             '/products/borevue', '/products/mamba', '/resources', '/resources/blogs', '/resources/news', '/resources/case-studies', '/resources/press-releases',
-            '/about', '/careers', '/contact', '/404',
+            '/about', '/services', '/careers', '/contact', '/404',
         ]);
-        document.title = isHome ? 'Estro Tech Robotics & Innovations' : `${titles[location.pathname] ?? (knownRoutes.has(location.pathname) ? pageName : 'Page Not Found')} | Estro Tech`;
+        document.title = isHome ? 'Robotics Company in Kerala | AI and IoT Solutions | Estro Tech' : (titles[location.pathname] ?? `${knownRoutes.has(location.pathname) ? pageName : 'Page Not Found'} | Estro Tech`);
         const descriptions = {
-            '/': 'We are a robotics company working with artificial intelligence, IoT, sensing and intelligent automation to address real-world challenges.',
-            '/products/robad': 'Discover RobAd, our in-store shopper engagement system.',
-            '/products/robad-lite': 'Discover RobAd Lite, our fixed-mount retail engagement system.',
-            '/products/borevue': 'Explore BoreVue, our smart manhole monitoring system.',
-            '/products/mamba': 'Explore Mamba, our robotic pipeline inspection crawler.',
-            '/about': 'Learn about our mission, vision and work in public infrastructure and retail technology.',
+            '/': 'Estro Tech Robotics is a robotics company in Kerala designing intelligent robots and AI and IoT solutions for retail, cities and industry across India.',
+            '/products/robad': 'RobAd is an in-store marketing robot that captures shopper attention at the shelf with light, audio and product motion. Proven in 999+ stores across India.',
+            '/products/robad-lite': 'RobAd Lite is a compact shelf-level marketing device for in-store audio advertising, built for cost-effective retail shelf promotion across many stores.',
+            '/products/borevue': 'BoreVue is a smart manhole monitoring system that tracks underground conditions in real time and alerts your team before drains overflow or flood.',
+            '/products/mamba': 'G Mamba is an AI-powered pipeline inspection robot that delivers 360° visual inspection and mapped defect data, removing the need for manual entry.',
+            '/about': 'Estro Tech Robotics is a robotics startup in Kerala, based at Infopark Thrissur, building intelligent robotics, AI and IoT systems for retail and cities.',
+            '/services': 'Estro Tech delivers end-to-end robotics and IoT solutions, from embedded engineering and AI systems to field deployment, for retail, cities and industry.',
             '/careers': 'Explore careers and disciplines with our team.',
-            '/contact': 'Contact our team in Koratty, Kerala.',
+            '/contact': 'Contact Estro Tech Robotics, a robotics company in Thrissur at Infopark Koratty. Speak to our team about RobAd, BoreVue, G Mamba or a custom project.',
             '/resources': 'Explore our blogs, news, case studies and press releases.',
             '/resources/blogs': 'Read our perspectives and ideas on robotics.',
             '/resources/news': 'Read our company news and updates.',
@@ -92,5 +97,5 @@ function ScrollManager() {
     return null;
 }
 export default function App() {
-    return (_jsxs(ContactEnquiryProvider, { children: [_jsx("a", { className: "skip-link", href: "#main-content", children: "Skip to content" }), _jsx(MotionObserver, {}), _jsx(RouteMetadata, {}), _jsx(ScrollManager, {}), _jsx(SiteHeader, {}), _jsxs(Routes, { children: [_jsx(Route, { path: "/", element: _jsx(HomePage, {}) }), _jsx(Route, { path: "/products/:slug", element: _jsx(ProductDetailPage, {}) }), _jsx(Route, { path: "/resources", element: _jsx(ResourcesPage, {}) }), _jsx(Route, { path: "/resources/:section/:slug", element: _jsx(ResourceArticlePage, {}) }), _jsx(Route, { path: "/resources/blogs", element: _jsx(ResourceCategoryPage, { category: "Blogs" }) }), _jsx(Route, { path: "/resources/news", element: _jsx(ResourceCategoryPage, { category: "News" }) }), _jsx(Route, { path: "/resources/case-studies", element: _jsx(ResourceCategoryPage, { category: "Case Studies" }) }), _jsx(Route, { path: "/resources/press-releases", element: _jsx(ResourceCategoryPage, { category: "Press Releases" }) }), _jsx(Route, { path: "/about", element: _jsx(AboutPage, {}) }), _jsx(Route, { path: "/careers", element: _jsx(CareersPage, {}) }), _jsx(Route, { path: "/contact", element: _jsx(ContactPage, {}) }), _jsx(Route, { path: "/404", element: _jsx(NotFoundPage, {}) }), _jsx(Route, { path: "*", element: _jsx(NotFoundPage, {}) })] }), _jsx(SiteFooter, {})] }));
+    return (_jsxs(ContactEnquiryProvider, { children: [_jsx("a", { className: "skip-link", href: "#main-content", children: "Skip to content" }), _jsx(MotionObserver, {}), _jsx(RouteMetadata, {}), _jsx(ScrollManager, {}), _jsx(SiteHeader, {}), _jsxs(Routes, { children: [_jsx(Route, { path: "/", element: _jsx(HomePage, {}) }), _jsx(Route, { path: "/products/:slug", element: _jsx(ProductDetailPage, {}) }), _jsx(Route, { path: "/resources", element: _jsx(ResourcesPage, {}) }), _jsx(Route, { path: "/resources/:section/:slug", element: _jsx(ResourceArticlePage, {}) }), _jsx(Route, { path: "/resources/blogs", element: _jsx(ResourceCategoryPage, { category: "Blogs" }) }), _jsx(Route, { path: "/resources/news", element: _jsx(ResourceCategoryPage, { category: "News" }) }), _jsx(Route, { path: "/resources/case-studies", element: _jsx(ResourceCategoryPage, { category: "Case Studies" }) }), _jsx(Route, { path: "/resources/press-releases", element: _jsx(ResourceCategoryPage, { category: "Press Releases" }) }), _jsx(Route, { path: "/about", element: _jsx(AboutPage, {}) }), _jsx(Route, { path: "/services", element: _jsx(ServicesPage, {}) }), _jsx(Route, { path: "/careers", element: _jsx(CareersPage, {}) }), _jsx(Route, { path: "/contact", element: _jsx(ContactPage, {}) }), _jsx(Route, { path: "/404", element: _jsx(NotFoundPage, {}) }), _jsx(Route, { path: "*", element: _jsx(NotFoundPage, {}) })] }), _jsx(SiteFooter, {})] }));
 }

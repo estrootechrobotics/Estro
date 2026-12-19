@@ -17,8 +17,8 @@ export function ProductFeatureShowcase({ product }) {
       <div className="page-shell">
         <header className="product-feature-showcase__header">
           <div className="product-feature-showcase__title">
-            <span>Why</span>
-            <img src={product.logo} alt={`${product.name} logo`} loading="lazy" />
+            <span>Key features</span>
+            <img src={product.featureLogo ?? product.logo} alt={`${product.name} logo`} loading="lazy" />
           </div>
           <span className="product-feature-showcase__count">
             {String(features.length).padStart(2, '0')} <i aria-hidden="true" /> KEY FEATURES

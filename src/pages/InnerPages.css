@@ -60,7 +60,27 @@
 @keyframes company-gallery-drift { to { transform: translateX(calc(-50% - 7px)); } }
 .about-support { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 48px 65px; }
 .about-support > p { max-width: 610px; margin: 0; color: #566d79; font-size: .76rem; line-height: 1.8; }
+.about-support__copy { max-width: 760px; }
+.about-support__copy .section-heading { margin: 12px 0 15px; font-size: clamp(2.7rem, 4.4vw, 4.2rem); }
+.about-support__copy > p { margin: 0; color: #566d79; font-size: .76rem; line-height: 1.8; }
 .about-support .button { flex: 0 0 auto; }
+.about-faq { padding-block: clamp(52px, 7vw, 88px); }
+.about-faq > .eyebrow { margin-bottom: 20px; }
+.about-faq > .section-heading { max-width: 760px; font-size: clamp(3rem, 5.5vw, 5.3rem); }
+.about-faq .product-detail__faq-list { margin-top: 28px; }
+.services-page__intro > p, .services-page__industries > p, .services-page__proof > p, .services-page__start > p { max-width: 850px; margin: 0; color: #566d79; font-size: .88rem; line-height: 1.9; }
+.services-page__capabilities > .eyebrow, .services-page__approach > .eyebrow, .services-page__industries > .eyebrow, .services-page__proof > .eyebrow { margin-bottom: 18px; }
+.services-page__capabilities > .section-heading, .services-page__approach > .section-heading, .services-page__industries > .section-heading, .services-page__proof > .section-heading, .services-page__start > .section-heading { margin-bottom: 30px; font-size: clamp(3rem, 5.5vw, 5.2rem); }
+.services-capability-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.services-capability-grid article { min-height: 190px; padding: 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.services-capability-grid article > span, .services-steps article > span { color: var(--electric); font-size: .58rem; font-weight: 700; letter-spacing: .12em; }
+.services-capability-grid h3, .services-steps h3 { margin: 22px 0 8px; color: var(--navy); font-size: 1.06rem; font-weight: 650; }
+.services-capability-grid p, .services-steps p { max-width: 470px; margin: 0; color: #5c707c; font-size: .76rem; line-height: 1.8; }
+.services-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; border-top: 1px solid var(--line); }
+.services-steps article { padding-top: 22px; }
+.services-steps h3 { margin-top: 14px; }
+.services-page__start { padding-bottom: 90px; }
+.services-page__start .button { margin-top: 24px; }
 
 .careers-layout { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); gap: clamp(44px, 8vw, 112px); }
 .careers-layout > div > .eyebrow { margin-bottom: 23px; }
@@ -286,6 +306,13 @@
   .about-gallery__strip figure:nth-child(3n + 2) { transform: translateY(10px); }
   .about-support { align-items: flex-start; flex-direction: column; padding-block: 37px 46px; }
   .about-support > p { font-size: .72rem; }
+  .about-support__copy > p { font-size: .72rem; }
+  .about-support__copy .section-heading { font-size: 2.5rem; }
+  .services-capability-grid { grid-template-columns: 1fr; }
+  .services-capability-grid article { min-height: 0; padding: 20px; }
+  .services-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .services-page__capabilities > .section-heading, .services-page__approach > .section-heading, .services-page__industries > .section-heading, .services-page__proof > .section-heading, .services-page__start > .section-heading { font-size: clamp(2.7rem, 10vw, 4rem); }
+  .about-faq > .section-heading { font-size: clamp(2.7rem, 10vw, 4rem); }
   .careers-skills li { min-height: 68px; grid-template-columns: 30px 1fr 15px; gap: 10px; font-size: .68rem; }
   .careers-openings__inner { grid-template-columns: 1fr; }
   .careers-openings__inner .section-heading { font-size: clamp(3.7rem, 13vw, 5rem); }
