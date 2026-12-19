@@ -126,30 +126,6 @@ const testimonials = [
         name: 'Mr. Rakesh Nair',
         role: 'Founder, Svojas Farms — Millets and more',
     },
-    {
-        quote: 'The in-store robotics concept made it easier to imagine new ways to draw attention to products and invite customer interaction.',
-        name: 'Sample retail partner',
-        role: 'Illustrative placeholder',
-        sample: true,
-    },
-    {
-        quote: 'The system brought sensing and connected information together in a way that was straightforward for our team to understand.',
-        name: 'Sample operations team',
-        role: 'Illustrative placeholder',
-        sample: true,
-    },
-    {
-        quote: 'We appreciated how the robotics discussion began with the real operating environment and the challenge to be solved.',
-        name: 'Sample infrastructure partner',
-        role: 'Illustrative placeholder',
-        sample: true,
-    },
-    {
-        quote: 'The demonstration helped us see how robotics and connected technologies could support a more practical workflow.',
-        name: 'Sample technology partner',
-        role: 'Illustrative placeholder',
-        sample: true,
-    },
 ];
 const resourceCategories = [
     { title: 'Blogs', description: 'Ideas, perspectives and technical thinking.', to: '/resources/blogs' },
