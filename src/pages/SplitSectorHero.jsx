@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import robadLogo from '../../Robad_black.png';
 import robadLiteLogo from '../../robad lite logo.png';
@@ -11,7 +10,7 @@ const sectors = [
     id: 'sanitation',
     number: '01',
     label: 'Sanitation & infrastructure',
-    title: 'Sanitation & Infrastructure',
+    title: 'Sanitation &\nInfrastructure',
     description: 'We design intelligent robots and connected systems that help cities manage what lies beneath their streets.',
     products: [
       { name: 'G Mamba', logo: mambaLogo, route: '/products/mamba' },
@@ -59,35 +58,10 @@ function SectorPanel({ sector }) {
 }
 
 export function SplitSectorHero() {
-  const [activeSide, setActiveSide] = useState(null);
-
-  function handlePointerMove(event) {
-    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-    const bounds = event.currentTarget.getBoundingClientRect();
-    const position = (event.clientX - bounds.left) / bounds.width;
-    if (position <= 0.14) {
-      setActiveSide('sanitation');
-    } else if (position >= 0.86) {
-      setActiveSide('retail');
-    } else {
-      setActiveSide(null);
-    }
-  }
-
   return (
     <section
       className="sector-hero"
-      data-active={activeSide ?? undefined}
       aria-label="Explore Estro Tech retail and sanitation robotics"
-      onPointerMove={handlePointerMove}
-      onPointerLeave={() => setActiveSide(null)}
-      onFocusCapture={(event) => {
-        const panel = event.target.closest('[data-sector]');
-        setActiveSide(panel?.getAttribute('data-sector') ?? null);
-      }}
-      onBlurCapture={(event) => {
-        if (!event.currentTarget.contains(event.relatedTarget)) setActiveSide(null);
-      }}
     >
       <picture className="sector-hero__backdrop" aria-hidden="true">
         <source
