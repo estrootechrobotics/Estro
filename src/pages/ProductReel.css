@@ -11,7 +11,6 @@
 .product-reel__copy h2 { margin: 13px 0 4px; color: #fff; font-size: clamp(3.2rem, 7vw, 6.4rem); font-weight: 500; letter-spacing: -.055em; line-height: .96; }
 .product-reel__category { color: #88dcff; font: 600 9px/1.5 Montserrat, sans-serif; letter-spacing: .16em; }
 .product-reel__description { max-width: 430px; margin: 22px 0 0; color: rgba(255,255,255,.72); font-size: .92rem; line-height: 1.8; }
-.product-reel__portfolio-copy { max-width: 470px; margin: 22px 0 0; color: rgba(255,255,255,.72); font-size: .82rem; line-height: 1.7; }
 .product-reel__points { display: grid; max-width: 430px; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 26px 0 0; padding: 17px 0; border-top: 1px solid rgba(255,255,255,.18); border-bottom: 1px solid rgba(255,255,255,.18); list-style: none; }
 .product-reel__points li { color: rgba(255,255,255,.8); font-size: .65rem; line-height: 1.5; }
 .product-reel__link { display: inline-flex; align-items: center; gap: 15px; margin-top: 28px; color: #fff; font-size: .78rem; font-weight: 600; text-decoration: none; }
