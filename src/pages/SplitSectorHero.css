@@ -43,8 +43,27 @@
   line-height: 1.55;
 }
 
+.sector-hero__backdrop {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.sector-hero__backdrop img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
 .sector-panel {
   position: relative;
+  z-index: 1;
   display: flex;
   flex: 1 1 50%;
   min-width: 0;
@@ -55,30 +74,6 @@
   color: #101b2a;
   isolation: isolate;
   transition: flex-basis .85s cubic-bezier(.2, .75, .2, 1);
-}
-
-.sector-panel__image,
-.sector-panel__wash {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
-.sector-panel__image {
-  object-fit: cover;
-  transform: scale(1.025);
-  transition: transform 1.2s cubic-bezier(.2, .75, .2, 1), filter .9s cubic-bezier(.2, .75, .2, 1);
-}
-
-.sector-panel__wash {
-  z-index: 0;
-  background: none;
-}
-
-.sector-panel--sanitation .sector-panel__wash {
-  background: none;
 }
 
 .sector-panel__content {
@@ -274,16 +269,6 @@
     flex-basis: 34%;
   }
 
-  .sector-hero[data-active='retail'] .sector-panel--retail .sector-panel__image,
-  .sector-hero[data-active='sanitation'] .sector-panel--sanitation .sector-panel__image {
-    transform: scale(1.075);
-  }
-
-  .sector-hero[data-active='retail'] .sector-panel--sanitation .sector-panel__image,
-  .sector-hero[data-active='sanitation'] .sector-panel--retail .sector-panel__image {
-    filter: saturate(.82) brightness(.96);
-  }
-
 }
 
 @media (max-width: 899px) {
@@ -302,6 +287,21 @@
     background: #f8fbfe;
   }
 
+  .sector-hero__backdrop {
+    position: relative;
+    inset: auto;
+    order: 1;
+    width: 100%;
+    height: auto;
+    flex: 0 0 auto;
+    background: #f8fbfe;
+  }
+
+  .sector-hero__backdrop img {
+    height: auto;
+    object-fit: contain;
+  }
+
   .sector-hero__heading h1 {
     font-size: clamp(32px, 7vw, 48px);
   }
@@ -313,8 +313,10 @@
 
   .sector-panel {
     flex: 0 0 auto;
+    order: 2;
     min-height: 50svh;
     padding: 115px 28px 52px;
+    background: #f8fbfe;
   }
 
   .sector-panel__content {
@@ -389,7 +391,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .sector-panel,
-  .sector-panel__image,
   .sector-panel__content,
   .sector-product,
   .sector-panel__link {

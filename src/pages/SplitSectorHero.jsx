@@ -4,8 +4,6 @@ import robadLogo from '../../Robad_black.png';
 import robadLiteLogo from '../../robad lite logo.png';
 import mambaLogo from '../../mamba logo.png';
 import boreVueLogo from '../../BOREVUE.png';
-import robadScene from '../assets/images/products/robad-main.webp';
-import mambaScene from '../assets/images/products/mamba-second.webp';
 import './SplitSectorHero.css';
 
 const sectors = [
@@ -15,9 +13,6 @@ const sectors = [
     label: 'Retail technology',
     title: 'Retail Technology',
     description: 'We design intelligent robots and connected systems that help brands win at the shelf.',
-    image: robadScene,
-    imageAlt: 'Estro Tech Robotics, a robotics company in Kerala',
-    imagePosition: '66% center',
     products: [
       { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
       { name: 'RobAd Lite', logo: robadLiteLogo, route: '/products/robad-lite' },
@@ -31,9 +26,6 @@ const sectors = [
     label: 'Sanitation & infrastructure',
     title: 'Sanitation & Infrastructure',
     description: 'We design intelligent robots and connected systems that help cities manage what lies beneath their streets.',
-    image: mambaScene,
-    imageAlt: 'G Mamba pipeline inspection robot inside a sewer pipe',
-    imagePosition: 'left center',
     products: [
       { name: 'G Mamba', logo: mambaLogo, route: '/products/mamba' },
       { name: 'BoreVue', logo: boreVueLogo, route: '/products/borevue' },
@@ -46,15 +38,6 @@ const sectors = [
 function SectorPanel({ sector }) {
   return (
     <article className={`sector-panel sector-panel--${sector.id}`} data-sector={sector.id} aria-labelledby={`${sector.id}-sector-title`}>
-      <img
-        className="sector-panel__image"
-        src={sector.image}
-        alt={sector.imageAlt}
-        fetchPriority={sector.id === 'retail' ? 'high' : 'auto'}
-        decoding="async"
-        style={{ objectPosition: sector.imagePosition }}
-      />
-      <div className="sector-panel__wash" aria-hidden="true" />
       <div className="sector-panel__content">
         <span className="sector-panel__eyebrow"><i aria-hidden="true" />{sector.number} / {sector.label}</span>
         <h2 id={`${sector.id}-sector-title`}>{sector.title}</h2>
@@ -106,6 +89,13 @@ export function SplitSectorHero() {
         if (!event.currentTarget.contains(event.relatedTarget)) setActiveSide(null);
       }}
     >
+      <picture className="sector-hero__backdrop" aria-hidden="true">
+        <source
+          srcSet="/images/hero/estro-hero-1280.jpg 1280w, /images/hero/estro-hero-1920.jpg 1920w, /images/hero/estro-hero-2560.jpg 2560w"
+          sizes="100vw"
+        />
+        <img src="/images/hero/estro-hero-1920.jpg" alt="" fetchPriority="high" decoding="async" />
+      </picture>
       <header className="sector-hero__heading">
         <h1>A robotics company in Kerala, <span>engineering for the real world</span></h1>
         <p>We design intelligent robots and connected systems that help brands win at the shelf and help cities manage what lies beneath their streets.</p>
