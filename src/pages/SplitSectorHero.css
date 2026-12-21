@@ -13,7 +13,7 @@
 .sector-hero__heading {
   position: absolute;
   z-index: 3;
-  top: clamp(132px, 13vh, 162px);
+  top: clamp(78px, 8vh, 98px);
   left: 50%;
   width: min(94%, 1100px);
   transform: translateX(-50%);
@@ -63,7 +63,7 @@
 
 @media (min-width: 900px) {
   .sector-hero__backdrop img {
-    transform: translateY(clamp(52px, 8vh, 84px));
+    transform: translateY(clamp(102px, 13vh, 135px));
   }
 }
 
@@ -288,7 +288,7 @@
     top: auto;
     left: auto;
     width: 100%;
-    padding: clamp(122px, 15vh, 148px) 22px 22px;
+    padding: clamp(84px, 11vh, 105px) 22px 22px;
     transform: none;
     background: #f8fbfe;
   }
