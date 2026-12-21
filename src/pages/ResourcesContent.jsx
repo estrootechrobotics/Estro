@@ -146,18 +146,32 @@ const news = [
     category: 'Product launch',
     date: 'November 2026',
     title: 'G-Mamba and BoreVue introduced at Huddle Global 2026',
-    description: 'Water Resources and Housing Minister Adv. Mons Joseph formally launched G-Mamba and BoreVue at Huddle Global 2026; Chief Minister Shri V.D. Satheesan officially unveiled them at Estro Tech’s exhibition stall.',
+    description: 'Water Resources and Housing Minister Adv. Mons Joseph formally launched G-Mamba and BoreVue at Huddle Global 2026.',
     slug: 'huddle-global-2026-showcase',
     section: 'news',
     image: productLaunchPhoto,
     imageAlt: 'G-Mamba and BoreVue presented during their Huddle Global 2026 launch',
-    galleryImages: [{ src: vdUnveilPhoto, alt: 'A product is unveiled at the Estro Tech stall during Huddle Global 2026' }],
     sourceLinks: [estroLinkedIn, huddleLaunchSource, huddleGlobalSource],
     body: [
       { heading: 'Launched by Minister Mons Joseph', text: 'At Huddle Global 2026, Adv. Mons Joseph, Kerala’s Minister for Water Resources and Housing, formally launched G-Mamba and BoreVue. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
-      { heading: 'Unveiled by the Chief Minister', text: 'Chief Minister Shri V.D. Satheesan officially unveiled the systems to visitors and inaugurated Estro Tech’s exhibition stall, where we shared our work in robotics, AI and IoT.' },
       { heading: 'Two infrastructure challenges', text: 'G-Mamba is our robotic pipeline-inspection system. BoreVue is our smart manhole-monitoring system, designed to provide real-time visibility into conditions such as water levels and overflow risks.' },
       { heading: 'Built with our ecosystem', text: 'Our launch announcement thanked Kerala Startup Mission and Genrobotics for their support. The event marked a new chapter alongside our established work in retail robotics with RobAd.' },
+    ],
+  },
+  {
+    category: 'Government engagement',
+    date: 'November 2026',
+    title: 'Kerala Chief Minister V.D. Satheesan unveils G-Mamba and BoreVue',
+    description: 'Chief Minister Shri V.D. Satheesan unveiled the two Estro Tech systems during his visit to our exhibition stall at Huddle Global 2026.',
+    slug: 'kerala-chief-minister-unveils-products',
+    section: 'news',
+    image: vdUnveilPhoto,
+    imageAlt: 'Kerala Chief Minister V.D. Satheesan unveiling a product at Estro Tech’s Huddle Global stall',
+    sourceLinks: [huddleLaunchSource, huddleGlobalSource],
+    body: [
+      { heading: 'An unveiling at Huddle Global', text: 'Kerala Chief Minister Shri V.D. Satheesan unveiled G-Mamba and BoreVue at Estro Tech’s exhibition stall during Huddle Global 2026. The Chief Minister also inaugurated the stall.' },
+      { heading: 'Systems for underground infrastructure', text: 'G-Mamba is our robotic pipeline-inspection system, while BoreVue is designed for smart manhole monitoring. Both products were developed to improve visibility into underground infrastructure.' },
+      { heading: 'A separate milestone for our team', text: 'Water Resources and Housing Minister Adv. Mons Joseph formally launched the products at the event. The Chief Minister’s unveiling marked another important moment for our team and our work in Kerala.' },
     ],
   },
   {
@@ -452,11 +466,6 @@ export function ResourceDetailPage({ PageHero }) {
         <div className="resource-detail__hero-image">
           {story.image ? <img src={story.image} alt={story.imageAlt} /> : <div className={`resource-detail__visual resource-detail__visual--${story.visual}`} aria-hidden="true"><span>{story.visual === 'huddle' ? 'HUDDLE\nGLOBAL' : 'ESTRO\nTECH'}</span><i>{story.date}</i></div>}
         </div>
-        {story.galleryImages?.length > 0 && (
-          <div className="resource-detail__gallery">
-            {story.galleryImages.map((image) => <figure key={image.src}><img src={image.src} alt={image.alt} loading="lazy" decoding="async" /></figure>)}
-          </div>
-        )}
         <div className="resource-detail__layout">
           <aside className="resource-detail__metadata">
             <span>{story.category}</span>
