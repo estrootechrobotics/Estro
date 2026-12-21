@@ -154,6 +154,8 @@ const news = [
     sourceLinks: [estroLinkedIn, huddleLaunchSource, huddleGlobalSource],
     body: [
       { heading: 'Launched by Minister Mons Joseph', text: 'At Huddle Global 2026, Adv. Mons Joseph, Kerala’s Minister for Water Resources and Housing, formally launched G-Mamba and BoreVue. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
+      { heading: 'Dignitaries and supporters', text: 'Our launch post names Mr. Venu Rajamony, IFS, and Tom Thomas, COO of Kerala Startup Mission, among the dignitaries present. It also acknowledges Anoop Ambika, Ashok Kurian Panjikaran (AKP), Vishaal B. Kadam and Varun Geethamony from Kerala Startup Mission; Genrobotics supporters Vimal Govind M.K., Arun George, Rashid Karimbanakkal, Nikhil N.P. and Jaleesh P.; and event coordinator Agil Ajith.' },
+      { heading: 'The team behind the launch', text: 'The post credits founders Christo Varghese, Rahul Vincent and Bonsto Wilson, together with Akhil Titus, Suad Badusha V.M., Ebin C.P., Fathih Sulaiman P.T., Edwin Davis Thaikkadan, Adhil Shanavas, Vighnesh Venu and Henan Varghese.' },
       { heading: 'Two infrastructure challenges', text: 'G-Mamba is our robotic pipeline-inspection system. BoreVue is our smart manhole-monitoring system, designed to provide real-time visibility into conditions such as water levels and overflow risks.' },
       { heading: 'Built with our ecosystem', text: 'Our launch announcement thanked Kerala Startup Mission and Genrobotics for their support. The event marked a new chapter alongside our established work in retail robotics with RobAd.' },
     ],
@@ -170,6 +172,8 @@ const news = [
     sourceLinks: [huddleLaunchSource, huddleGlobalSource],
     body: [
       { heading: 'An unveiling at Huddle Global', text: 'Kerala Chief Minister Shri V.D. Satheesan unveiled G-Mamba and BoreVue at Estro Tech’s exhibition stall during Huddle Global 2026. The Chief Minister also inaugurated the stall.' },
+      { heading: 'Guests and partners', text: 'Our event update says the Chief Minister was joined by Shri P.K. Kunhalikutty, Minister for Industries and IT. It also thanks the Kerala Startup Mission team—Anoop Ambika, Ashok Kurian Panjikaran (AKP), Vishaal B. Kadam, Varun Geethamony, Tom Thomas, Dr. Deepu Krishnan P.R. and Abhishek J. Prakash—alongside Genrobotics supporters Vimal Govind M.K., Arun George and Jaleesh P., and event coordinators Agil Ajith and Sanath Subin Raj.' },
+      { heading: 'Estro Tech team', text: 'The team named in the update includes founders Christo Varghese, Rahul Vincent and Bonsto Wilson, with Jackson Christopher, Akhil Titus, Suad Badusha V.M., Ebin C.P., Fathih Sulaiman P.T., Edwin Davis Thaikkadan, Adhil Shanavas and Vighnesh Venu.' },
       { heading: 'Systems for underground infrastructure', text: 'G-Mamba is our robotic pipeline-inspection system, while BoreVue is designed for smart manhole monitoring. Both products were developed to improve visibility into underground infrastructure.' },
       { heading: 'A separate milestone for our team', text: 'Water Resources and Housing Minister Adv. Mons Joseph formally launched the products at the event. The Chief Minister’s unveiling marked another important moment for our team and our work in Kerala.' },
     ],
