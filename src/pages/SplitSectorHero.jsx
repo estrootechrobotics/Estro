@@ -51,6 +51,8 @@ function SectorPanel({ sector }) {
 }
 
 export function SplitSectorHero() {
+  const heroImageBase = `${import.meta.env.BASE_URL}images/hero/`;
+
   return (
     <section
       className="sector-hero"
@@ -58,10 +60,10 @@ export function SplitSectorHero() {
     >
       <picture className="sector-hero__backdrop" aria-hidden="true">
         <source
-          srcSet="/images/hero/estro-hero-1280.jpg 1280w, /images/hero/estro-hero-1920.jpg 1920w, /images/hero/estro-hero-2560.jpg 2560w"
+          srcSet={`${heroImageBase}estro-hero-1280.jpg 1280w, ${heroImageBase}estro-hero-1920.jpg 1920w, ${heroImageBase}estro-hero-2560.jpg 2560w`}
           sizes="100vw"
         />
-        <img src="/images/hero/estro-hero-1920.jpg" alt="" fetchPriority="high" decoding="async" />
+        <img src={`${heroImageBase}estro-hero-1920.jpg`} alt="" fetchPriority="high" decoding="async" />
       </picture>
       <header className="sector-hero__heading">
         <h1>A robotics company in Kerala, <span>engineering for the real world</span></h1>

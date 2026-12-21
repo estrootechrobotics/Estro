@@ -30,6 +30,7 @@ const productGroups = [
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
+  const [activeProductGroup, setActiveProductGroup] = useState(null);
   const [headerVisible, setHeaderVisible] = useState(true);
   const headerRef = useRef(null);
   const productsTriggerRef = useRef(null);
@@ -40,11 +41,13 @@ export function SiteHeader() {
   const closeMenu = () => {
     setMenuOpen(false);
     setProductsOpen(false);
+    setActiveProductGroup(null);
   };
 
   useEffect(() => {
     setMenuOpen(false);
     setProductsOpen(false);
+    setActiveProductGroup(null);
     setHeaderVisible(true);
   }, [pathname]);
 
@@ -87,6 +90,7 @@ export function SiteHeader() {
           onClick={() => {
             setMenuOpen((open) => !open);
             setProductsOpen(false);
+            setActiveProductGroup(null);
           }}
         >
           <span />
@@ -106,16 +110,21 @@ export function SiteHeader() {
               onMouseEnter={() => {
                 if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setProductsOpen(true);
               }}
-              onMouseLeave={() => setProductsOpen(false)}
+              onMouseLeave={() => {
+                setProductsOpen(false);
+                setActiveProductGroup(null);
+              }}
               onBlurCapture={(event) => {
                 const nextTarget = event.relatedTarget;
                 if (!(nextTarget instanceof Node) || !event.currentTarget.contains(nextTarget)) {
                   setProductsOpen(false);
+                  setActiveProductGroup(null);
                 }
               }}
               onKeyDownCapture={(event) => {
                 if (event.key === 'Escape' && productsOpen) {
                   setProductsOpen(false);
+                  setActiveProductGroup(null);
                   productsTriggerRef.current?.focus();
                 }
               }}
@@ -128,7 +137,11 @@ export function SiteHeader() {
                 aria-controls="product-category-menu"
                 onClick={() => {
                   const hasHoverPointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-                  setProductsOpen((open) => hasHoverPointer || !open);
+                  setProductsOpen((open) => {
+                    const shouldOpen = hasHoverPointer || !open;
+                    if (!shouldOpen || !open) setActiveProductGroup(null);
+                    return shouldOpen;
+                  });
                 }}
               >
                 Products
@@ -143,10 +156,40 @@ export function SiteHeader() {
                 aria-label="Products"
                 aria-hidden={!productsOpen}
               >
-                {productGroups.map((group) => (
-                  <section className="site-nav__product-group" key={group.label}>
-                    <h2>{group.label}</h2>
-                    {group.products.map((product) => (
+                {activeProductGroup === null ? (
+                  <div className="site-nav__product-categories" aria-label="Choose a product category">
+                    {productGroups.map((group, index) => (
+                      <button
+                        type="button"
+                        className="site-nav__product-category"
+                        tabIndex={productsOpen ? 0 : -1}
+                        onClick={() => {
+                          productsTriggerRef.current?.focus();
+                          setActiveProductGroup(index);
+                        }}
+                        key={group.label}
+                      >
+                        <span>{group.label}</span>
+                        <i aria-hidden="true">↗</i>
+                      </button>
+                    ))}
+                  </div>
+                ) : (
+                  <section className="site-nav__product-group">
+                    <button
+                      type="button"
+                      className="site-nav__product-back"
+                      tabIndex={productsOpen ? 0 : -1}
+                      onClick={() => {
+                        productsTriggerRef.current?.focus();
+                        setActiveProductGroup(null);
+                      }}
+                    >
+                      <span aria-hidden="true">←</span>
+                      All product categories
+                    </button>
+                    <h2>{productGroups[activeProductGroup].label}</h2>
+                    {productGroups[activeProductGroup].products.map((product) => (
                       <Link
                         to={product.to}
                         tabIndex={productsOpen ? 0 : -1}
@@ -158,7 +201,7 @@ export function SiteHeader() {
                       </Link>
                     ))}
                   </section>
-                ))}
+                )}
               </div>
             </div>
 

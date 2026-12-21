@@ -213,6 +213,7 @@ export function ContactPage() {
         <div className="contact-details">
           <div><span>COMPANY</span><strong>Estro Tech Robotics and Innovations Pvt Ltd</strong></div>
           <a href="mailto:contact@estrotech.in"><span>EMAIL</span><strong>contact@estrotech.in</strong><i aria-hidden="true">↗</i></a>
+          <a href="tel:+917306153206"><span>PHONE</span><strong>+91 7306153206</strong><i aria-hidden="true">↗</i></a>
           <div><span>OFFICE</span><strong>Infopark Thrissur, Koratty, Thrissur, Kerala, India</strong></div>
           <div><span>OFFICE HOURS</span><strong>Monday to Saturday</strong></div>
         </div>
