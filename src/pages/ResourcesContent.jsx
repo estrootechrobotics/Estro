@@ -155,7 +155,6 @@ const news = [
     body: [
       { heading: 'Launched by Minister Mons Joseph', text: 'At Huddle Global 2026, Adv. Mons Joseph, Kerala’s Minister for Water Resources and Housing, formally launched G-Mamba and BoreVue. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
       { heading: 'Dignitaries and supporters', text: 'Our launch post names Mr. Venu Rajamony, IFS, and Tom Thomas, COO of Kerala Startup Mission, among the dignitaries present. It also acknowledges Anoop Ambika, Ashok Kurian Panjikaran (AKP), Vishaal B. Kadam and Varun Geethamony from Kerala Startup Mission; Genrobotics supporters Vimal Govind M.K., Arun George, Rashid Karimbanakkal, Nikhil N.P. and Jaleesh P.; and event coordinator Agil Ajith.' },
-      { heading: 'The team behind the launch', text: 'The post credits founders Christo Varghese, Rahul Vincent and Bonsto Wilson, together with Akhil Titus, Suad Badusha V.M., Ebin C.P., Fathih Sulaiman P.T., Edwin Davis Thaikkadan, Adhil Shanavas, Vighnesh Venu and Henan Varghese.' },
       { heading: 'Two infrastructure challenges', text: 'G-Mamba is our robotic pipeline-inspection system. BoreVue is our smart manhole-monitoring system, designed to provide real-time visibility into conditions such as water levels and overflow risks.' },
       { heading: 'Built with our ecosystem', text: 'Our launch announcement thanked Kerala Startup Mission and Genrobotics for their support. The event marked a new chapter alongside our established work in retail robotics with RobAd.' },
     ],
