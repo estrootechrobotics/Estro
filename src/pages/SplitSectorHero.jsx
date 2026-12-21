@@ -8,21 +8,8 @@ import './SplitSectorHero.css';
 
 const sectors = [
   {
-    id: 'retail',
-    number: '01',
-    label: 'Retail technology',
-    title: 'Retail Technology',
-    description: 'We design intelligent robots and connected systems that help brands win at the shelf.',
-    products: [
-      { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
-      { name: 'RobAd Lite', logo: robadLiteLogo, route: '/products/robad-lite' },
-    ],
-    link: '/products/robad',
-    linkText: 'Explore our products',
-  },
-  {
     id: 'sanitation',
-    number: '02',
+    number: '01',
     label: 'Sanitation & infrastructure',
     title: 'Sanitation & Infrastructure',
     description: 'We design intelligent robots and connected systems that help cities manage what lies beneath their streets.',
@@ -31,6 +18,19 @@ const sectors = [
       { name: 'BoreVue', logo: boreVueLogo, route: '/products/borevue' },
     ],
     link: '/products/mamba',
+    linkText: 'Explore our products',
+  },
+  {
+    id: 'retail',
+    number: '02',
+    label: 'Retail technology',
+    title: 'Retail Technology',
+    description: 'We design intelligent robots and connected systems that help brands win at the shelf.',
+    products: [
+      { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
+      { name: 'RobAd Lite', logo: robadLiteLogo, route: '/products/robad-lite' },
+    ],
+    link: '/products/robad',
     linkText: 'Explore our products',
   },
 ];
@@ -66,9 +66,9 @@ export function SplitSectorHero() {
     const bounds = event.currentTarget.getBoundingClientRect();
     const position = (event.clientX - bounds.left) / bounds.width;
     if (position <= 0.14) {
-      setActiveSide('retail');
-    } else if (position >= 0.86) {
       setActiveSide('sanitation');
+    } else if (position >= 0.86) {
+      setActiveSide('retail');
     } else {
       setActiveSide(null);
     }
