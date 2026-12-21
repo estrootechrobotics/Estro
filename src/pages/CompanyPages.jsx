@@ -23,7 +23,17 @@ export function ResourceArticlePage() {
     return _jsx(ResourceDetailPage, { PageHero: PageHero });
 }
 export function AboutPage() {
-  const gallery = [gallery01, gallery02, gallery03, gallery04, gallery05, gallery06, gallery07];
+  const gallery = [
+    { src: vdUnveilPhoto, alt: 'Kerala Chief Minister V.D. Satheesan unveiling a product at the Estro Tech Huddle Global stall', fit: 'contain' },
+    { src: productLaunchPhoto, alt: 'G-Mamba and BoreVue presented during their Huddle Global 2026 launch', fit: 'contain' },
+    { src: gallery01, alt: 'Estro Tech engineering team at Infopark Thrissur' },
+    { src: gallery02, alt: 'Estro Tech team members sharing a document at a meeting' },
+    { src: gallery03, alt: 'Estro Tech colleagues gathered onstage at an event' },
+    { src: gallery04, alt: 'Estro Tech team members presenting a plaque together' },
+    { src: gallery05, alt: 'Estro Tech colleagues with a certificate at an event' },
+    { src: gallery06, alt: 'Estro Tech team members gathered at a public event' },
+    { src: gallery07, alt: 'Estro Tech colleagues holding a certificate together' },
+  ];
   const galleryTrack = [...gallery, ...gallery];
   const faqs = [
     { question: 'Who is Estro Tech Robotics?', answer: 'A robotics startup in Kerala that designs intelligent robots and connected systems for retail brands and public infrastructure.' },
@@ -89,8 +99,8 @@ export function AboutPage() {
         </div>
         <div className="about-gallery__strip">
           {galleryTrack.map((image, index) => (
-            <figure aria-hidden={index >= gallery.length} key={`${index}-${image}`}>
-              <img src={image} alt={index >= gallery.length ? '' : index === 0 ? 'Estro Tech Robotics team at Infopark Thrissur' : `Estro Tech team and work, gallery image ${index + 1}`} loading="lazy" />
+            <figure aria-hidden={index >= gallery.length} key={`${index}-${image.src}`}>
+              <img className={image.fit === 'contain' ? 'about-gallery__image--contain' : undefined} src={image.src} alt={index >= gallery.length ? '' : image.alt} loading="lazy" decoding="async" />
               <figcaption>ESTRO TECH / {String((index % gallery.length) + 1).padStart(2, '0')}</figcaption>
             </figure>
           ))}
