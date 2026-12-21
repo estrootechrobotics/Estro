@@ -232,38 +232,6 @@
   transform: translate(2px, -2px);
 }
 
-.sector-panel__link {
-  display: inline-flex;
-  align-items: center;
-  gap: 18px;
-  padding-bottom: 11px;
-  border-bottom: 1px solid rgba(16, 27, 42, .55);
-  color: #101b2a;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .15em;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: gap .3s ease, color .3s ease;
-}
-
-.sector-panel--retail .sector-panel__link {
-  margin-left: auto;
-  margin-right: 0;
-}
-
-.sector-panel__link:hover {
-  gap: 27px;
-  color: #007bc7;
-}
-
-.sector-panel__link span {
-  color: #0197f6;
-  font-size: 18px;
-  line-height: 10px;
-}
-
-.sector-panel:focus-within .sector-panel__link,
 .sector-product:focus-visible {
   outline: 2px solid #0197f6;
   outline-offset: 4px;
@@ -386,16 +354,12 @@
     height: 21px;
   }
 
-  .sector-panel__link {
-    font-size: 9px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .sector-panel,
   .sector-panel__content,
-  .sector-product,
-  .sector-panel__link {
+  .sector-product {
     transition: none;
   }
 }

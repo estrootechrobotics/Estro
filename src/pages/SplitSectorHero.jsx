@@ -16,8 +16,6 @@ const sectors = [
       { name: 'G Mamba', logo: mambaLogo, route: '/products/mamba' },
       { name: 'BoreVue', logo: boreVueLogo, route: '/products/borevue' },
     ],
-    link: '/products/mamba',
-    linkText: 'Explore our products',
   },
   {
     id: 'retail',
@@ -29,8 +27,6 @@ const sectors = [
       { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
       { name: 'RobAd Lite', logo: robadLiteLogo, route: '/products/robad-lite' },
     ],
-    link: '/products/robad',
-    linkText: 'Explore our products',
   },
 ];
 
@@ -49,9 +45,6 @@ function SectorPanel({ sector }) {
             </Link>
           ))}
         </nav>
-        <Link className="sector-panel__link" to={sector.link}>
-          {sector.linkText}<span aria-hidden="true">↗</span>
-        </Link>
       </div>
     </article>
   );
