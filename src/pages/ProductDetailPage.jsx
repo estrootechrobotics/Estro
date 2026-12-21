@@ -29,20 +29,33 @@ import { ContactButton } from '../components/ContactButton';
 import { ProductFeatureShowcase } from './ProductFeatureShowcase';
 import './InnerPages.css';
 function ApplicationIcon({ label }) {
-    const name = /supermarket/i.test(label) ? 'cart'
-        : /modern trade/i.test(label) ? 'storefront'
-            : /consumer packaged|fmcg|consumer brands/i.test(label) ? 'package'
-                : /pharm|hospital|health/i.test(label) ? 'health'
-                    : /fashion|appliance/i.test(label) ? 'shopping'
-                        : /high-footfall/i.test(label) ? 'people'
-                            : /municipal|urban local/i.test(label) ? 'civic'
-                                : /water|drainage/i.test(label) ? 'water'
-                                    : /smart.city/i.test(label) ? 'smartCity'
-                                        : /industrial|industry|estate|economic zone/i.test(label) ? 'factory'
-                                            : /pipeline|inspection|maintenance/i.test(label) ? 'pipeline'
-                                                : /park|open space|residential|community/i.test(label) ? 'community'
-                                                    : /infrastructure/i.test(label) ? 'infrastructure'
-                                                        : 'transit';
+    const name = [
+        [/supermarket/i, 'cart'],
+        [/hypermarket|convenience store/i, 'storefront'],
+        [/product launch/i, 'launch'],
+        [/festive|onam|diwali/i, 'celebration'],
+        [/sampling/i, 'sample'],
+        [/category activations/i, 'tag'],
+        [/packaged food/i, 'package'],
+        [/personal care/i, 'bottle'],
+        [/pharmacy/i, 'health'],
+        [/beverage/i, 'drink'],
+        [/household/i, 'home'],
+        [/chain-wide/i, 'connected'],
+        [/municipal/i, 'civic'],
+        [/smart city/i, 'smartCity'],
+        [/water and sewerage|water supply/i, 'water'],
+        [/large drainage|stormwater/i, 'drainage'],
+        [/industrial/i, 'factory'],
+        [/airport/i, 'airplane'],
+        [/port/i, 'anchor'],
+        [/institutional campus/i, 'campus'],
+        [/pre-rehabilitation/i, 'inspect'],
+        [/post-rehabilitation/i, 'verified'],
+        [/sewer network|pipeline|inspection|maintenance/i, 'pipeline'],
+        [/park|open space|residential|community/i, 'community'],
+        [/infrastructure/i, 'infrastructure'],
+    ].find(([pattern]) => pattern.test(label))?.[1] ?? 'transit';
     const shapes = {
         cart: _jsxs(_Fragment, { children: [_jsx("path", { d: "M5 8h5l3 19h21l5-14H11" }), _jsx("path", { d: "M15 18h20M18 34a2 2 0 1 0 0 .1M32 34a2 2 0 1 0 0 .1" })] }),
         storefront: _jsxs(_Fragment, { children: [_jsx("path", { d: "M7 20h34v22H7zM5 20l4-11h30l4 11" }), _jsx("path", { d: "M15 42V27h10v15m-15-22v-5m8 5v-5m8 5v-5m8 5v-5" })] }),
@@ -60,6 +73,20 @@ function ApplicationIcon({ label }) {
         pipeline: _jsxs(_Fragment, { children: [_jsx("path", { d: "M7 14h9v20H7zm25 0h9v20h-9zM16 19h16m-16 10h16" }), _jsx("circle", { cx: "24", cy: "24", r: "5" })] }),
         community: _jsxs(_Fragment, { children: [_jsx("path", { d: "m5 21 12-10 12 10v20H5zm24 0 7-6 7 6v20h-7" }), _jsx("path", { d: "M13 41V28h8v13m11-10h3m-3 7h3" })] }),
         transit: _jsxs(_Fragment, { children: [_jsx("path", { d: "M9 38V20l6-9h18l6 9v18zM9 20h30M15 11l-2 9m20-9 2 9" }), _jsx("circle", { cx: "16", cy: "31", r: "3" }), _jsx("circle", { cx: "32", cy: "31", r: "3" })] }),
+        launch: _jsxs(_Fragment, { children: [_jsx("path", { d: "M24 5c8 5 12 13 11 22l-11 9-11-9c-1-9 3-17 11-22Z" }), _jsx("circle", { cx: "24", cy: "19", r: "4" }), _jsx("path", { d: "m15 29-6 8 10-3m14-5 6 8-10-3M24 36v7" })] }),
+        celebration: _jsxs(_Fragment, { children: [_jsx("path", { d: "M24 5v8m0 22v8M5 24h8m22 0h8M10 10l6 6m16 16 6 6m0-28-6 6m-16 16-6 6" }), _jsx("path", { d: "m24 16 3 5 6 3-6 3-3 5-3-5-6-3 6-3z" })] }),
+        sample: _jsxs(_Fragment, { children: [_jsx("path", { d: "M14 8h20M18 8l2 31h8l2-31M20 22h12" }), _jsx("path", { d: "M17 14h14" })] }),
+        tag: _jsxs(_Fragment, { children: [_jsx("path", { d: "M6 9v13l20 20 16-16L22 6H9a3 3 0 0 0-3 3Z" }), _jsx("circle", { cx: "15", cy: "15", r: "2.5" })] }),
+        drink: _jsxs(_Fragment, { children: [_jsx("path", { d: "M10 14h28l-3 27H13zM13 20h22M18 9l-2-4m10 4V4m7 5 3-4" }), _jsx("path", { d: "M19 27v7m10-7v7" })] }),
+        home: _jsxs(_Fragment, { children: [_jsx("path", { d: "m5 22 19-16 19 16M9 20v22h30V20M19 42V28h10v14" }), _jsx("path", { d: "M34 12V7h6v10" })] }),
+        connected: _jsxs(_Fragment, { children: [_jsx("circle", { cx: "24", cy: "24", r: "5" }), _jsx("circle", { cx: "9", cy: "11", r: "4" }), _jsx("circle", { cx: "39", cy: "11", r: "4" }), _jsx("circle", { cx: "9", cy: "38", r: "4" }), _jsx("circle", { cx: "39", cy: "38", r: "4" }), _jsx("path", { d: "m13 14 7 7m8 0 7-7m-22 21 7-6m8 0 7 6" })] }),
+        drainage: _jsxs(_Fragment, { children: [_jsx("path", { d: "M5 12h38v8H5zm0 16h38v8H5z" }), _jsx("path", { d: "M12 20v8m8-8v8m8-8v8m8-8v8" })] }),
+        airplane: _jsxs(_Fragment, { children: [_jsx("path", { d: "m42 8-4-4-11 12-17-4-4 4 16 8-8 9-6-1-3 3 9 4 5 9 3-3-1-6 9-8 8 16 4-4-4-17z" })] }),
+        anchor: _jsxs(_Fragment, { children: [_jsx("circle", { cx: "24", cy: "10", r: "5" }), _jsx("path", { d: "M24 15v27m-11-17H6c0 11 8 18 18 18s18-7 18-18h-7M17 22h14" })] }),
+        campus: _jsxs(_Fragment, { children: [_jsx("path", { d: "m5 17 19-11 19 11M9 20v20m10-20v20m10-20v20m10-20v20M5 42h38M13 16h22" }), _jsx("path", { d: "M20 13h8" })] }),
+        inspect: _jsxs(_Fragment, { children: [_jsx("circle", { cx: "21", cy: "21", r: "13" }), _jsx("path", { d: "m31 31 11 11M15 21h12m-6-6v12" })] }),
+        verified: _jsxs(_Fragment, { children: [_jsx("path", { d: "M24 5 40 11v12c0 10-6 16-16 20C14 39 8 33 8 23V11z" }), _jsx("path", { d: "m16 24 6 6 11-12" })] }),
+        bottle: _jsxs(_Fragment, { children: [_jsx("path", { d: "M19 5h10v7l4 4v23H15V16l4-4z" }), _jsx("path", { d: "M19 12h10M15 24h18m-12 7h6" })] }),
     };
     return _jsx("span", { className: "product-application-icon", "aria-hidden": "true", children: _jsx("svg", { viewBox: "0 0 48 48", fill: "none", stroke: "currentColor", strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round", children: shapes[name] }) });
 }
@@ -70,7 +97,7 @@ const products = {
         heroIntro: 'Win attention at the moment of purchase. In a crowded aisle, a product has only a few seconds to be noticed. RobAd is an in-store marketing robot designed for that moment. When a shopper approaches, it highlights your product with focused light, delivers a short audio message and gently moves the pack, drawing attention exactly where buying decisions are made.',
         contextImage: robadSecond, heroImage: robadMain, heroImageAlt: 'RobAd in-store marketing robot on a supermarket shelf', contextAlt: 'Shoppers engaging with a product promoted by RobAd', contextTitle: 'Where the decision is made',
         contextCopy: 'Media campaigns build awareness, but the final choice happens at the shelf. As a retail advertising robot, RobAd carries your brand\'s message to the point of sale, delivering consistent engagement in every store without the cost of on-ground promoters.',
-        statement: 'The in-store marketing robot',
+        statement: 'The in-store\nmarketing robot',
         description: 'Media campaigns build awareness, but the final choice happens at the shelf.',
         featureIntro: '',
         workflowTitle: 'How the in-store marketing robot works',
@@ -108,7 +135,7 @@ const products = {
         heroIntro: 'Consistent brand presence in every aisle. RobAd Lite is a compact shelf-level marketing device that gives your product a voice at the point of sale. Mounted directly on the shelf edge, it plays scheduled audio messages and responds to passing shoppers with motion-sensitive lighting.',
         contextImage: robadLiteContext, heroImage: robadLiteMain, heroImageAlt: 'RobAd Lite shelf-level marketing device on a retail shelf', contextAlt: 'RobAd Lite delivering a brand message in a supermarket aisle', contextTitle: 'Designed for scale',
         contextCopy: 'Focused on in-store audio advertising and lighting, it offers a lower cost per store, quick installation and dependable daily performance.',
-        statement: 'The shelf-level marketing device',
+        statement: 'The shelf-level\nmarketing device',
         heroImageAlt: 'RobAd Lite shelf-level marketing device on a retail shelf',
         description: 'RobAd Lite is ideal for brands planning wide retail rollouts.',
         featureIntro: '',

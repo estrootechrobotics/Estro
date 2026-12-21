@@ -17,14 +17,13 @@ export function ProductFeatureShowcase({ product }) {
       <div className="page-shell">
         <header className="product-feature-showcase__header">
           <div className="product-feature-showcase__title">
-            <span>Key features</span>
+            <h2 id="product-feature-heading">Key features</h2>
             <img src={product.featureLogo ?? product.logo} alt={`${product.name} logo`} loading="lazy" />
           </div>
           <span className="product-feature-showcase__count">
             {String(features.length).padStart(2, '0')} <i aria-hidden="true" /> KEY FEATURES
           </span>
         </header>
-        <h2 className="visually-hidden" id="product-feature-heading">Key features of {product.name}</h2>
         <p className="product-feature-showcase__intro">{product.featureIntro}</p>
         <div className="product-feature-showcase__layout">
           <div className="product-feature-showcase__column product-feature-showcase__column--left">
