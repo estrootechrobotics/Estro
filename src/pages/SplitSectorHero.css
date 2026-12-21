@@ -74,15 +74,11 @@
 
 .sector-panel__wash {
   z-index: 0;
-  background:
-    linear-gradient(90deg, rgba(248, 251, 254, .78) 0%, rgba(248, 251, 254, .48) 44%, rgba(248, 251, 254, .08) 100%),
-    linear-gradient(0deg, rgba(248, 251, 254, .42) 0%, rgba(248, 251, 254, 0) 72%);
+  background: none;
 }
 
 .sector-panel--sanitation .sector-panel__wash {
-  background:
-    linear-gradient(90deg, rgba(248, 251, 254, .04) 0%, rgba(248, 251, 254, .16) 34%, rgba(248, 251, 254, .62) 72%, rgba(248, 251, 254, .80) 100%),
-    linear-gradient(0deg, rgba(248, 251, 254, .38) 0%, rgba(248, 251, 254, 0) 72%);
+  background: none;
 }
 
 .sector-panel__content {
