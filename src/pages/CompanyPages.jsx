@@ -9,6 +9,8 @@ import gallery04 from '../assets/images/gallery/estro-gallery-04.jpg';
 import gallery05 from '../assets/images/gallery/estro-gallery-05.jpg';
 import gallery06 from '../assets/images/gallery/estro-gallery-06.jpg';
 import gallery07 from '../assets/images/gallery/estro-gallery-07.jpg';
+import vdUnveilPhoto from '../../vd unveil.png';
+import productLaunchPhoto from '../../product launch.png';
 import './InnerPages.css';
 import { ResourcesLanding, ResourceCategory, ResourceDetailPage } from './ResourcesContent';
 export function ResourcesPage() {
@@ -43,6 +45,18 @@ export function AboutPage() {
             <p>That experience led us to larger challenges, from monsoon flooding to hazardous manual sewer inspection. The result was BoreVue and G Mamba. Today, Estro Tech Robotics is a growing robotics company in India, with complete in-house capability across mechanical design, electronics, AI and IoT.</p>
             <Link className="inline-link" to="/products/robad">Explore our products <span aria-hidden="true">↗</span></Link>
           </div>
+        </div>
+      </section>
+      <section className="about-huddle page-shell" aria-labelledby="about-huddle-title">
+        <div className="about-huddle__images">
+          <figure className="about-huddle__image-main"><img src={vdUnveilPhoto} alt="A product is unveiled at the Estro Tech stall during Huddle Global 2026" loading="lazy" decoding="async" /></figure>
+          <figure className="about-huddle__image-detail"><img src={productLaunchPhoto} alt="G-Mamba and BoreVue presented during their Huddle Global 2026 launch" loading="lazy" decoding="async" /></figure>
+        </div>
+        <div className="about-huddle__copy">
+          <span className="eyebrow"><i /> HUDDLE GLOBAL 2026</span>
+          <h2 className="section-heading" id="about-huddle-title">A new chapter for <span>underground infrastructure.</span></h2>
+          <p>At Huddle Global 2026, Water Resources and Housing Minister Adv. Mons Joseph formally launched G-Mamba and BoreVue. Chief Minister Shri V.D. Satheesan officially unveiled the products at our exhibition stall and inaugurated the stall.</p>
+          <Link className="inline-link" to="/resources/news/huddle-global-2026-showcase">Read the launch story <span aria-hidden="true">↗</span></Link>
         </div>
       </section>
       <section className="about-values section-pad page-shell">

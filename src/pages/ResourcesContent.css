@@ -52,6 +52,9 @@
 .resource-detail { padding-block: clamp(44px, 6vw, 76px) 110px; }
 .resource-detail__hero-image { position: relative; width: 100%; aspect-ratio: 2.05 / 1; overflow: hidden; border: 1px solid rgba(4,43,94,.09); border-radius: 7px; background: #edf5f9; }
 .resource-detail__hero-image > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.resource-detail__gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+.resource-detail__gallery figure { min-width: 0; margin: 0; overflow: hidden; aspect-ratio: 1.7 / 1; border: 1px solid rgba(4,43,94,.09); border-radius: 7px; background: #edf5f9; }
+.resource-detail__gallery img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .resource-detail__visual { display: flex; width: 100%; height: 100%; flex-direction: column; justify-content: space-between; padding: clamp(22px, 5vw, 62px); color: #fff; background: linear-gradient(135deg, #042b5e, #0c4c82); }
 .resource-detail__visual--huddle { background: linear-gradient(135deg, #042b5e 0%, #07599b 58%, #01a9f3 140%); }
 .resource-detail__visual span { white-space: pre-line; font-size: clamp(2.4rem, 7vw, 6.4rem); font-weight: 620; letter-spacing: -.06em; line-height: .9; }
@@ -103,6 +106,7 @@
   .resource-detail-page .inner-hero__content { display: block; }
   .resource-detail-page .inner-hero__content h1 { font-size: clamp(2.65rem, 10vw, 4rem); line-height: .98; }
   .resource-detail__hero-image { aspect-ratio: 1.25 / 1; }
+  .resource-detail__gallery { grid-template-columns: 1fr; }
   .resource-detail__layout { grid-template-columns: 1fr; gap: 23px; }
   .resource-detail__metadata { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
   .resource-detail__metadata a { margin: 0 0 0 auto; }

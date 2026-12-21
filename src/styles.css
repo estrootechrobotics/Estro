@@ -625,6 +625,18 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
 .recognition-mark { position: relative; display: block; flex: 0 0 auto; overflow: hidden; }
 .recognition-mark img { position: absolute; display: block; max-width: none; }
 
+.huddle-launch { background: #f4f8fa; }
+.huddle-launch__layout { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: clamp(40px, 7vw, 102px); }
+.huddle-launch__images { position: relative; min-width: 0; min-height: 330px; }
+.huddle-launch__images figure { position: absolute; overflow: hidden; margin: 0; border: 1px solid rgba(4,43,94,.11); border-radius: 6px; background: #e9f1f4; box-shadow: 0 20px 55px rgba(4,43,94,.12); }
+.huddle-launch__images img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.huddle-launch__image-main { inset: 0 9% 7% 0; }
+.huddle-launch__image-detail { right: 0; bottom: 0; width: 43%; aspect-ratio: .86 / 1; }
+.huddle-launch__copy { max-width: 620px; }
+.huddle-launch__copy .eyebrow { margin-bottom: 22px; }
+.huddle-launch__copy .section-heading { margin-bottom: 18px; color: var(--navy); font-size: clamp(3rem, 5.1vw, 5rem); }
+.huddle-launch__copy .section-heading span { color: var(--electric); }
+.huddle-launch__copy > p { max-width: 560px; margin: 0 0 22px; color: #536d7c; font-size: .8rem; line-height: 1.9; }
 .resources-teaser { background: #f4f8fa; }
 .resources-teaser__heading { margin-bottom: 39px; }
 .resources-teaser__heading .text-link { margin-bottom: 9px; }
@@ -783,6 +795,10 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
   .recognition-marquee { padding-block: 13px; }
   .recognition-track__group { gap: 44px; padding-inline: 25px; }
   .recognition-mark { transform: scale(.84); transform-origin: center; }
+  .huddle-launch__layout { grid-template-columns: 1fr; gap: 28px; }
+  .huddle-launch__images { min-height: 250px; }
+  .huddle-launch__copy .section-heading { font-size: clamp(2.9rem, 10vw, 4rem); }
+  .huddle-launch__copy > p { font-size: .75rem; }
   .resources-teaser__heading { margin-bottom: 23px; }
   .resources-teaser__heading .text-link { margin: 17px 0 0; }
   .resource-links { grid-template-columns: 1fr; }

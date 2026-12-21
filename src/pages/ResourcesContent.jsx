@@ -3,6 +3,11 @@ import industrialPipeline from '../../Industrial Pipeline.png';
 import wetCity from '../../Wet City.png';
 import robadRetail from '../assets/images/products/robad-main.webp';
 import robadLiteRetail from '../assets/images/products/robad-lite-retail-context.jpg';
+import founderTeam from '../assets/images/gallery/estro-gallery-07.jpg';
+import seedMilestone from '../assets/images/gallery/estro-gallery-02.jpg';
+import sireAward from '../assets/images/gallery/estro-gallery-01.jpg';
+import vdUnveilPhoto from '../../vd unveil.png';
+import productLaunchPhoto from '../../product launch.png';
 import { Link, useParams } from 'react-router-dom';
 import './ResourcesContent.css';
 
@@ -22,7 +27,7 @@ const huddleGlobalSource = {
   url: 'https://huddleglobal.co.in/',
 };
 const huddleLaunchSource = {
-  label: 'Christo Kollannur’s Huddle launch post',
+  label: 'Christo Kollannur’s Huddle Global launch and event update',
   url: 'https://in.linkedin.com/in/christo-kollannur-7a44a1135',
 };
 const fundingSources = [
@@ -34,6 +39,24 @@ const fundingSources = [
   {
     label: 'Genrobotics funding announcement',
     url: 'https://www.mdniche.com/media_room_detail/6559',
+  },
+];
+const rahulProfileSource = {
+  label: 'Vidya Academy founder profile and comments',
+  url: 'https://news.vidyaacademy.ac.in/2026/06/11/vidya-alumnus-mr-rahul-vincent-leads-estro-tech-robotics-to-rs1-crore-seed-funding-milestone/',
+};
+const christoFounderSources = [
+  {
+    label: 'MSME-DI Thrissur Annual Report 2021–22 (page 72)',
+    url: 'https://msmedithrissur.gov.in/assets/uploads/downloadfile/Annual-Report-of-MSME-DI-Thrissur-2021-22.pdf#page=72',
+  },
+  {
+    label: 'St Mary’s College report on Christo Kollannur’s UV robot session (page 11)',
+    url: 'https://stmaryscollegethrissur.edu.in/admin/uploads/dept_report/95/dept_report.pdf#page=11',
+  },
+  {
+    label: 'The New Indian Express: oxygen concentrator project',
+    url: 'https://www.newindianexpress.com/amp/story/good-news/2021/Nov/19/kerala-students-make-affordable-oxygen-concentrator-2385327.html',
   },
 ];
 
@@ -81,7 +104,39 @@ const blogs = [
     body: [
       { heading: 'Two environments, one engineering approach', text: 'We began with RobAd, an in-store marketing robot built to draw attention to products in busy retail aisles. At Huddle Global 2026, we introduced G-Mamba for robotic pipeline inspection and BoreVue for smart manhole monitoring.' },
       { heading: 'Making hidden infrastructure easier to see', text: 'G-Mamba is designed to travel inside underground pipelines and report what it sees. BoreVue is designed to monitor manhole conditions, including water levels and overflow risks. Each system addresses a different part of the underground network.' },
-      { heading: 'Built in Kerala, shared at Huddle', text: 'Huddle Global ran from 12 to 14 November 2026 at The Leela Raviz Kovalam. We used the event to show our infrastructure products, meet people across the startup ecosystem and share the next part of our work.' },
+      { heading: 'Built in Kerala, shared at Huddle', text: 'At Huddle Global 2026, Water Resources and Housing Minister Adv. Mons Joseph formally launched G-Mamba and BoreVue. Chief Minister Shri V.D. Satheesan officially unveiled the systems to visitors and inaugurated Estro Tech’s exhibition stall.' },
+    ],
+  },
+  {
+    category: 'Founder journey',
+    date: '2021–2023',
+    title: 'From campus prototypes to real-world robotics',
+    description: 'Public profiles document Christo Kollannur’s early work on prototypes, UV disinfection robotics and building Estro Tech from an engineering campus.',
+    slug: 'christo-kollannur-campus-prototypes',
+    image: founderTeam,
+    imageAlt: 'Estro Tech team members together at an event',
+    section: 'blogs',
+    sourceLinks: christoFounderSources,
+    body: [
+      { heading: 'The first prototypes', text: 'A 2021–22 profile from the MSME Development Institute, Thrissur, records that Christo Kollannur began developing medical-device and healthcare-robot prototypes through the Innovation and Entrepreneurship Development Centre at Government Engineering College, Thrissur.' },
+      { heading: 'Learning by building', text: 'A later St Mary’s College report describes a session where Christo discussed the development of the UV disinfection robot, prototype work and the process of building a startup. The New Indian Express also reported on a pandemic-era oxygen concentrator developed by engineering students with Estro Tech.' },
+      { heading: 'A practical engineering thread', text: 'Across these accounts, the recurring theme is practical problem solving: making prototypes, testing them in context and working toward products that address real needs.' },
+    ],
+  },
+  {
+    category: 'Founder perspective',
+    date: '11 June 2026',
+    title: 'Rahul Vincent’s advice to the next generation of builders',
+    description: 'In a Vidya Academy profile, our co-founder reflects on Estro Tech’s journey and shares advice for students interested in entrepreneurship.',
+    slug: 'rahul-vincent-founder-advice',
+    image: seedMilestone,
+    imageAlt: 'Estro Tech team marking a company milestone',
+    section: 'blogs',
+    sourceLinks: [rahulProfileSource],
+    body: [
+      { heading: 'A campus-to-company journey', text: 'Vidya Academy’s profile identifies Rahul Vincent as Estro Tech’s co-founder and CTO and connects the company’s ₹1 crore seed funding milestone with its growth in robotics, automation and AIoT.' },
+      { heading: 'Create value by solving hard problems', text: 'In comments published with the profile, Rahul encourages aspiring founders to focus on creating value, learn from setbacks and stay committed to solving meaningful problems.' },
+      { heading: 'Read the original profile', text: 'The linked source includes Rahul’s reflections and the academy’s account of Estro Tech’s development. Open it for the full profile and original wording.' },
     ],
   },
 ];
@@ -91,13 +146,16 @@ const news = [
     category: 'Product launch',
     date: 'November 2026',
     title: 'G-Mamba and BoreVue introduced at Huddle Global 2026',
-    description: 'We unveiled two underground infrastructure systems at Kerala Startup Mission’s three-day startup event in Kovalam.',
+    description: 'Water Resources and Housing Minister Adv. Mons Joseph formally launched G-Mamba and BoreVue at Huddle Global 2026; Chief Minister Shri V.D. Satheesan officially unveiled them at Estro Tech’s exhibition stall.',
     slug: 'huddle-global-2026-showcase',
     section: 'news',
-    visual: 'huddle',
+    image: productLaunchPhoto,
+    imageAlt: 'G-Mamba and BoreVue presented during their Huddle Global 2026 launch',
+    galleryImages: [{ src: vdUnveilPhoto, alt: 'A product is unveiled at the Estro Tech stall during Huddle Global 2026' }],
     sourceLinks: [estroLinkedIn, huddleLaunchSource, huddleGlobalSource],
     body: [
-      { heading: 'A product launch in Kovalam', text: 'At Huddle Global 2026, we introduced G-Mamba and BoreVue, two systems developed for underground infrastructure. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
+      { heading: 'Launched by Minister Mons Joseph', text: 'At Huddle Global 2026, Adv. Mons Joseph, Kerala’s Minister for Water Resources and Housing, formally launched G-Mamba and BoreVue. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
+      { heading: 'Unveiled by the Chief Minister', text: 'Chief Minister Shri V.D. Satheesan officially unveiled the systems to visitors and inaugurated Estro Tech’s exhibition stall, where we shared our work in robotics, AI and IoT.' },
       { heading: 'Two infrastructure challenges', text: 'G-Mamba is our robotic pipeline-inspection system. BoreVue is our smart manhole-monitoring system, designed to provide real-time visibility into conditions such as water levels and overflow risks.' },
       { heading: 'Built with our ecosystem', text: 'Our launch announcement thanked Kerala Startup Mission and Genrobotics for their support. The event marked a new chapter alongside our established work in retail robotics with RobAd.' },
     ],
@@ -109,7 +167,8 @@ const news = [
     description: 'The investment supports our robotics, AIoT and infrastructure technology work.',
     slug: 'genrobotics-seed-round',
     section: 'news',
-    visual: 'seed',
+    image: seedMilestone,
+    imageAlt: 'Estro Tech team marking a company milestone',
     sourceLinks: fundingSources,
     body: [
       { heading: 'A robotics-focused investment', text: 'Genrobotics led a ₹1 crore seed investment in Estro Tech Robotics, announced on 5 June 2026. The announcement describes the investment as support for our work in robotics, AIoT, automation and intelligent systems.' },
@@ -124,11 +183,43 @@ const news = [
     description: 'Our retail technology work received recognition at the South India Retail Excellence Awards.',
     slug: 'sire-2026-retail-innovation-recognition',
     section: 'news',
-    visual: 'recognition',
+    image: sireAward,
+    imageAlt: 'Estro Tech team at a company event',
     sourceLinks: [estroLinkedIn],
     body: [
       { heading: 'Recognition for retail technology', text: 'We shared that Estro Tech Robotics was recognized for Retail Innovation at the South India Retail Excellence Awards 2026. The recognition reflects our work on shopper engagement inside stores.' },
       { heading: 'A team milestone', text: 'We see this as recognition of the work of our team and the trust of our clients, partners and supporters. RobAd remains our in-store platform for helping brands communicate with shoppers at the shelf.' },
+    ],
+  },
+  {
+    category: 'Founder story',
+    date: '19 November 2021',
+    title: 'Estro Tech team collaborates on an oxygen concentrator',
+    description: 'The New Indian Express reported on a pandemic-era oxygen concentrator developed by Government Engineering College, Thrissur students with Estro Tech Robotics.',
+    slug: 'oxygen-concentrator-project-2021',
+    section: 'news',
+    image: founderTeam,
+    imageAlt: 'Estro Tech team members together at an event',
+    sourceLinks: [{ label: 'The New Indian Express report', url: 'https://www.newindianexpress.com/amp/story/good-news/2021/Nov/19/kerala-students-make-affordable-oxygen-concentrator-2385327.html' }],
+    body: [
+      { heading: 'A student-led engineering project', text: 'The New Indian Express reported that students from Government Engineering College, Thrissur developed an oxygen concentrator with Estro Tech Robotics during the COVID-19 pandemic. The prototype was handed over to Government Medical College Hospital, Thrissur.' },
+      { heading: 'Designed for local conditions', text: 'The report describes the team’s aim to build a device suited to Kerala’s climate and to supply oxygen to multiple patients. It also quotes co-founder Christo Kollannur on the project’s design goals.' },
+      { heading: 'Read the coverage', text: 'Open the original article for its reporting, project details and quotations from the team.' },
+    ],
+  },
+  {
+    category: 'Media feature',
+    date: '11 May 2024',
+    title: 'Channel IAM features Estro Tech’s retail robotics work',
+    description: 'The Channel IAM video feature looks at RobAd and how robotics, light, sound and motion can support product engagement in stores.',
+    slug: 'channeliam-retail-robotics-feature',
+    section: 'news',
+    image: robadRetail,
+    imageAlt: 'RobAd in a supermarket aisle',
+    sourceLinks: [{ label: 'Watch the Channel IAM feature on YouTube', url: 'https://www.youtube.com/watch?v=-WDAM6OwSso' }],
+    body: [
+      { heading: 'A look at RobAd', text: 'Channel IAM’s feature introduces RobAd as an in-store marketing system and discusses how it combines robotics with light, sound and motion in physical retail environments.' },
+      { heading: 'Media coverage', text: 'This is a product-focused video feature, rather than a founder interview. The original video is linked below.' },
     ],
   },
 ];
@@ -361,6 +452,11 @@ export function ResourceDetailPage({ PageHero }) {
         <div className="resource-detail__hero-image">
           {story.image ? <img src={story.image} alt={story.imageAlt} /> : <div className={`resource-detail__visual resource-detail__visual--${story.visual}`} aria-hidden="true"><span>{story.visual === 'huddle' ? 'HUDDLE\nGLOBAL' : 'ESTRO\nTECH'}</span><i>{story.date}</i></div>}
         </div>
+        {story.galleryImages?.length > 0 && (
+          <div className="resource-detail__gallery">
+            {story.galleryImages.map((image) => <figure key={image.src}><img src={image.src} alt={image.alt} loading="lazy" decoding="async" /></figure>)}
+          </div>
+        )}
         <div className="resource-detail__layout">
           <aside className="resource-detail__metadata">
             <span>{story.category}</span>
