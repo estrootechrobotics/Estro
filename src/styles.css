@@ -1894,8 +1894,8 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
 .product-applications__heading .section-heading { font-size: clamp(2.35rem, 4.4vw, 4.1rem); line-height: 1.04; }
 .product-applications__heading .section-heading span { color: var(--electric); }
 .product-applications__heading > p { max-width: 720px; margin: 14px auto 0; color: #536975; font-size: .75rem; line-height: 1.8; }
-.product-detail__applications ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 180px)); align-items: start; justify-content: center; justify-items: center; gap: 32px clamp(15px, 3vw, 42px); margin: 0; padding: 0; border: 0; list-style: none; }
-.product-detail__applications li { display: flex; width: 100%; min-height: 0; flex-direction: column; align-items: center; justify-content: flex-start; gap: 17px; padding: 0 8px; border: 0; color: #111; font-size: .72rem; font-weight: 600; line-height: 1.5; text-align: center; }
+.product-detail__applications ul { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 32px clamp(15px, 3vw, 42px); margin: 0; padding: 0; border: 0; list-style: none; }
+.product-detail__applications li { display: flex; flex: 0 1 180px; width: auto; max-width: 180px; min-height: 0; flex-direction: column; align-items: center; justify-content: flex-start; gap: 17px; padding: 0 8px; border: 0; color: #111; font-size: .72rem; font-weight: 600; line-height: 1.5; text-align: center; }
 .product-application-icon { display: grid; width: 54px; height: 54px; place-items: center; color: #0f0f0f; }
 .product-application-icon svg { display: block; width: 48px; height: 48px; }
 
@@ -1923,7 +1923,8 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
   .product-feature-heading > span { font-size: .46rem; }
   .product-feature-list, .product-feature-list[data-feature-count="6"] { grid-template-columns: 1fr; gap: 25px; }
   .product-feature-card__visual { aspect-ratio: 1.65; }
-  .product-detail__applications ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 10px; }
+  .product-detail__applications ul { gap: 28px 10px; }
+  .product-detail__applications li { flex-basis: calc(50% - 5px); max-width: calc(50% - 5px); }
   .product-applications__heading { margin-bottom: 35px; }
   .product-applications__heading > p { font-size: .7rem; }
 }
