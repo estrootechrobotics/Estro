@@ -466,12 +466,12 @@ body.has-motion .scroll-reveal:not(.is-visible) { opacity: 0; transform: transla
   body.has-motion .scroll-reveal:not(.is-visible) { opacity: 1; transform: none; }
 }
 
-.inner-page.resources-hub .inner-hero__content h1 { font-size: clamp(3rem, 5.8vw, 5.3rem); line-height: 1.02; }
-.inner-page.resources-hub .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(2.8rem, 5.2vw, 4.6rem); line-height: 1.04; }
+.inner-page.resources-hub .inner-hero__content h1 { font-size: clamp(2.8rem, 4.4vw, 4.5rem); line-height: 1.02; }
+.inner-page.resources-hub .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(2.6rem, 4.1vw, 4rem); line-height: 1.04; }
 
 @media (max-width: 800px) {
-  .inner-page.resources-hub .inner-hero__content h1 { font-size: clamp(2rem, 7vw, 3.5rem); }
-  .inner-page.resources-hub .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(2rem, 6.8vw, 3.25rem); }
+  .inner-page.resources-hub .inner-hero__content h1 { font-size: clamp(2rem, 6.8vw, 3.2rem); }
+  .inner-page.resources-hub .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(2rem, 6.5vw, 3rem); }
 }
 
 
@@ -2391,3 +2391,10 @@ body,
 
 .inner-hero__content { margin-top: 0; }
 .product-reel__copy h2 { margin-top: 0; }
+
+.inner-page .inner-hero__content h1 { font-size: clamp(2.8rem, 4.4vw, 4.5rem); line-height: 1.02; }
+
+@media (max-width: 800px) {
+  .inner-page .inner-hero__content h1 { font-size: clamp(2rem, 6.8vw, 3.2rem); }
+  .inner-hero--services .inner-hero__content h1 { font-size: clamp(2rem, 6.8vw, 3.2rem); }
+}
