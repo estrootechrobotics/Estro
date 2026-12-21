@@ -10,6 +10,17 @@
   font-family: 'DM Sans', sans-serif;
 }
 
+.sector-hero__image {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  pointer-events: none;
+}
+
 .sector-hero__heading {
   position: absolute;
   z-index: 3;
@@ -45,6 +56,7 @@
 
 .sector-panel {
   position: relative;
+  z-index: 1;
   display: flex;
   flex: 1 1 50%;
   min-width: 0;
@@ -53,23 +65,17 @@
   overflow: hidden;
   padding: clamp(28px, 5vw, 76px);
   color: #101b2a;
+  background: transparent;
   isolation: isolate;
   transition: flex-basis .85s cubic-bezier(.2, .75, .2, 1);
 }
 
-.sector-panel__image,
 .sector-panel__wash {
   position: absolute;
   z-index: -1;
   inset: 0;
   width: 100%;
   height: 100%;
-}
-
-.sector-panel__image {
-  object-fit: cover;
-  transform: scale(1.025);
-  transition: transform 1.2s cubic-bezier(.2, .75, .2, 1), filter .9s cubic-bezier(.2, .75, .2, 1);
 }
 
 .sector-panel__wash {
@@ -278,22 +284,22 @@
     flex-basis: 34%;
   }
 
-  .sector-hero[data-active='retail'] .sector-panel--retail .sector-panel__image,
-  .sector-hero[data-active='sanitation'] .sector-panel--sanitation .sector-panel__image {
-    transform: scale(1.075);
-  }
-
-  .sector-hero[data-active='retail'] .sector-panel--sanitation .sector-panel__image,
-  .sector-hero[data-active='sanitation'] .sector-panel--retail .sector-panel__image {
-    filter: saturate(.82) brightness(.96);
-  }
-
 }
 
 @media (max-width: 899px) {
   .sector-hero {
     min-height: auto;
     flex-direction: column;
+  }
+
+  .sector-hero__image {
+    position: relative;
+    inset: auto;
+    display: block;
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
   }
 
   .sector-hero__heading {
@@ -393,7 +399,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .sector-panel,
-  .sector-panel__image,
   .sector-panel__content,
   .sector-product,
   .sector-panel__link {
