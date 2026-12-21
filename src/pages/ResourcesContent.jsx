@@ -13,6 +13,30 @@ const resourceCategories = [
   { title: 'Press Releases', detail: 'Official announcements and media updates.', to: '/resources/press-releases', number: '04' },
 ];
 
+const estroLinkedIn = {
+  label: 'Estro Tech Robotics on LinkedIn',
+  url: 'https://in.linkedin.com/company/estro-tech-robotics',
+};
+const huddleGlobalSource = {
+  label: 'Huddle Global 2026 official event site',
+  url: 'https://huddleglobal.co.in/',
+};
+const huddleLaunchSource = {
+  label: 'Christo Kollannur’s Huddle launch post',
+  url: 'https://in.linkedin.com/in/christo-kollannur-7a44a1135',
+};
+const fundingSources = [
+  estroLinkedIn,
+  {
+    label: 'Vidya Academy funding coverage',
+    url: 'https://news.vidyaacademy.ac.in/2026/06/11/vidya-alumnus-mr-rahul-vincent-leads-estro-tech-robotics-to-rs1-crore-seed-funding-milestone/',
+  },
+  {
+    label: 'Genrobotics funding announcement',
+    url: 'https://www.mdniche.com/media_room_detail/6559',
+  },
+];
+
 const blogs = [
   {
     category: 'Retail robotics',
@@ -44,34 +68,67 @@ const blogs = [
       { heading: 'Connect placement and engagement', text: 'When an interactive display is aligned with a product’s position and promotion, the experience can be easier for shoppers to notice and for retail teams to review.' },
     ],
   },
+  {
+    category: 'Company perspective',
+    date: 'November 2026',
+    title: 'From retail shelves to the infrastructure beneath them',
+    description: 'At Huddle Global 2026, we introduced two systems for underground infrastructure alongside the retail technology that started our journey.',
+    slug: 'from-retail-to-underground-infrastructure',
+    image: industrialPipeline,
+    imageAlt: 'Industrial pipeline representing Estro Tech’s underground infrastructure work',
+    section: 'blogs',
+    sourceLinks: [estroLinkedIn, huddleLaunchSource, huddleGlobalSource],
+    body: [
+      { heading: 'Two environments, one engineering approach', text: 'We began with RobAd, an in-store marketing robot built to draw attention to products in busy retail aisles. At Huddle Global 2026, we introduced G-Mamba for robotic pipeline inspection and BoreVue for smart manhole monitoring.' },
+      { heading: 'Making hidden infrastructure easier to see', text: 'G-Mamba is designed to travel inside underground pipelines and report what it sees. BoreVue is designed to monitor manhole conditions, including water levels and overflow risks. Each system addresses a different part of the underground network.' },
+      { heading: 'Built in Kerala, shared at Huddle', text: 'Huddle Global ran from 12 to 14 November 2026 at The Leela Raviz Kovalam. We used the event to show our infrastructure products, meet people across the startup ecosystem and share the next part of our work.' },
+    ],
+  },
 ];
 
 const news = [
   {
-    category: 'Company news',
-    date: '5 June 2026',
-    title: 'Genrobotics leads ₹1 crore seed round for Estro Tech Robotics',
-    description: 'The announcement describes support for our robotics, AIoT and infrastructure technology plans.',
-    slug: 'genrobotics-seed-round',
-    section: 'news',
-    visual: 'seed',
-    body: [
-      { heading: 'A robotics-focused investment', text: 'On 5 June 2026, Genrobotics announced a ₹1 crore seed investment in our company. The announcement describes the investment as support for our work in robotics, AIoT, automation and intelligent systems.' },
-      { heading: 'Infrastructure technology plans', text: 'The announcement also outlines development plans for inspection robotics for underground utility networks and AI-powered sewer-line monitoring. These are described as areas of development, not completed deployments.' },
-      { heading: 'Retail work continues', text: 'The same announcement says we plan to continue scaling our RobAd platform while strengthening our research and development work.' },
-    ],
-  },
-  {
-    category: 'Upcoming showcase',
-    date: '12 November 2026',
-    title: 'We announce a reveal at Huddle Global 2026',
-    description: 'We announced an upcoming showcase at Huddle Global in Kovalam.',
+    category: 'Product launch',
+    date: 'November 2026',
+    title: 'G-Mamba and BoreVue introduced at Huddle Global 2026',
+    description: 'We unveiled two underground infrastructure systems at Kerala Startup Mission’s three-day startup event in Kovalam.',
     slug: 'huddle-global-2026-showcase',
     section: 'news',
     visual: 'huddle',
+    sourceLinks: [estroLinkedIn, huddleLaunchSource, huddleGlobalSource],
     body: [
-      { heading: 'A scheduled showcase', text: 'We announced a new showcase at Huddle Global 2026 in Kovalam. Our post named 12 November 2026 as the showcase date and The Leela Raviz Kovalam as the venue.' },
-      { heading: 'Robotics from Kerala', text: 'We presented the showcase as part of our robotics and technology work developed in India. Product details were not specified in the post.' },
+      { heading: 'A product launch in Kovalam', text: 'At Huddle Global 2026, we introduced G-Mamba and BoreVue, two systems developed for underground infrastructure. The event took place from 12 to 14 November at The Leela Raviz Kovalam.' },
+      { heading: 'Two infrastructure challenges', text: 'G-Mamba is our robotic pipeline-inspection system. BoreVue is our smart manhole-monitoring system, designed to provide real-time visibility into conditions such as water levels and overflow risks.' },
+      { heading: 'Built with our ecosystem', text: 'Our launch announcement thanked Kerala Startup Mission and Genrobotics for their support. The event marked a new chapter alongside our established work in retail robotics with RobAd.' },
+    ],
+  },
+  {
+    category: 'Company news',
+    date: '5 June 2026',
+    title: 'Genrobotics leads ₹1 crore seed round for Estro Tech Robotics',
+    description: 'The investment supports our robotics, AIoT and infrastructure technology work.',
+    slug: 'genrobotics-seed-round',
+    section: 'news',
+    visual: 'seed',
+    sourceLinks: fundingSources,
+    body: [
+      { heading: 'A robotics-focused investment', text: 'Genrobotics led a ₹1 crore seed investment in Estro Tech Robotics, announced on 5 June 2026. The announcement describes the investment as support for our work in robotics, AIoT, automation and intelligent systems.' },
+      { heading: 'Infrastructure technology', text: 'The funding announcement outlines work on inspection robotics for underground utility networks and AI-driven sewer monitoring. We have since introduced G-Mamba and BoreVue, which address pipeline inspection and manhole monitoring respectively.' },
+      { heading: 'Retail work continues', text: 'The announcement also describes plans to continue scaling RobAd while strengthening research and development.' },
+    ],
+  },
+  {
+    category: 'Recognition',
+    date: '2026',
+    title: 'Estro Tech recognized for Retail Innovation at SIRE 2026',
+    description: 'Our retail technology work received recognition at the South India Retail Excellence Awards.',
+    slug: 'sire-2026-retail-innovation-recognition',
+    section: 'news',
+    visual: 'recognition',
+    sourceLinks: [estroLinkedIn],
+    body: [
+      { heading: 'Recognition for retail technology', text: 'We shared that Estro Tech Robotics was recognized for Retail Innovation at the South India Retail Excellence Awards 2026. The recognition reflects our work on shopper engagement inside stores.' },
+      { heading: 'A team milestone', text: 'We see this as recognition of the work of our team and the trust of our clients, partners and supporters. RobAd remains our in-store platform for helping brands communicate with shoppers at the shelf.' },
     ],
   },
 ];
@@ -93,29 +150,33 @@ const useCases = [
     ],
   },
   {
-    category: 'Development focus · Infrastructure',
-    title: 'Underground utility inspection',
-    description: 'We have outlined development plans for inspection robotics intended to support assessment of underground utility networks.',
+    category: 'Product application · Pipeline inspection',
+    title: 'Pipeline inspection with G-Mamba',
+    description: 'G-Mamba is designed to inspect underground pipelines and report visual and route information to the operator.',
     slug: 'underground-utility-inspection',
     image: industrialPipeline,
-    imageAlt: 'Industrial pipeline representing underground utility inspection',
+    imageAlt: 'Industrial pipeline representing robotic pipeline inspection with G-Mamba',
     section: 'case-studies',
+    sourceLinks: [estroLinkedIn],
     body: [
-      { heading: 'A challenging environment', text: 'Underground utility networks can be difficult to inspect and maintain. We have identified inspection robotics for these networks as a development focus.' },
-      { heading: 'Robotics for assessment', text: 'Our announced direction is to develop systems that can help operators assess underground assets and plan maintenance. This is an application focus described in our public announcement, not a claim of a completed deployment.' },
+      { heading: 'Inspecting inside a pipeline', text: 'G-Mamba is a robotic crawler designed to enter underground pipelines and give operators a view of their internal condition. Estro Tech describes the system for pipe diameters from 150 to 950 mm.' },
+      { heading: 'Information for operators', text: 'Our product information describes live video, pipeline-route mapping, a digital pipe model and crack-location reporting. These functions help inspection teams review the pipe without relying only on external signs.' },
+      { heading: 'Scope of this use case', text: 'This page describes the product’s stated application based on Estro Tech’s published information. It does not claim a named customer deployment or a measured project outcome.' },
     ],
   },
   {
-    category: 'Development focus · Public infrastructure',
-    title: 'Sewer infrastructure monitoring',
-    description: 'Our announced roadmap includes AI-powered sewer-line monitoring and predictive maintenance systems. These are development areas, not a claim of completed deployments.',
+    category: 'Product application · Manhole monitoring',
+    title: 'Manhole monitoring with BoreVue',
+    description: 'BoreVue is designed to give infrastructure teams real-time visibility into manhole water levels and overflow risks.',
     slug: 'sewer-infrastructure-monitoring',
     image: wetCity,
-    imageAlt: 'Urban infrastructure representing sewer monitoring',
+    imageAlt: 'Urban drainage infrastructure representing BoreVue manhole monitoring',
     section: 'case-studies',
+    sourceLinks: [estroLinkedIn],
     body: [
-      { heading: 'Monitoring public infrastructure', text: 'Our public roadmap describes AI-powered monitoring for sewer infrastructure, with connected information intended to help operators understand system conditions.' },
-      { heading: 'A development focus', text: 'Predictive maintenance is listed as part of the announced direction. These capabilities are presented as development plans rather than confirmed customer deployments.' },
+      { heading: 'Visibility below street level', text: 'BoreVue is our smart manhole-monitoring system. Estro Tech describes it as a way for municipal teams and infrastructure operators to see changing conditions beneath the street.' },
+      { heading: 'Monitoring and alerts', text: 'Our published product information lists real-time water-level monitoring, overflow detection and early alerts, with remote access through a cloud platform.' },
+      { heading: 'Scope of this use case', text: 'This is a product application overview based on Estro Tech’s public description. It does not claim a named customer deployment or a measured project outcome.' },
     ],
   },
 ];
@@ -143,9 +204,16 @@ function StoryCard({ story, index = 0 }) {
         <h3>{story.title}</h3>
         <p>{story.description}</p>
         {story.results && <div className="resource-story-card__results">{story.results.map((result) => <span key={result}>{result}</span>)}</div>}
-        <Link to={`/resources/${story.section}/${story.slug}`}>
-          Read {story.section === 'case-studies' ? 'use case' : story.section === 'blogs' ? 'blog' : 'news'} <span aria-hidden="true">↗</span>
-        </Link>
+        <div className="resource-story-card__actions">
+          <Link to={`/resources/${story.section}/${story.slug}`}>
+            Read {story.section === 'case-studies' ? 'use case' : story.section === 'blogs' ? 'blog' : 'news'} <span aria-hidden="true">↗</span>
+          </Link>
+          {story.sourceLinks?.[0] && (
+            <a href={story.sourceLinks[0].url} target="_blank" rel="noreferrer" aria-label={`Open source: ${story.sourceLinks[0].label}`}>
+              Source <span aria-hidden="true">↗</span>
+            </a>
+          )}
+        </div>
       </div>
     </article>
   );
@@ -200,7 +268,7 @@ export function ResourcesLanding({ PageHero }) {
         index="blogs"
         eyebrow="01 / BLOGS"
         title="Ideas from the field."
-        description="Perspectives on retail strategy and how robotics can shape in-store engagement."
+        description="Perspectives on retail robotics, infrastructure systems and what we are building in Kerala."
         stories={blogs}
         to="/resources/blogs"
       />
@@ -208,7 +276,7 @@ export function ResourcesLanding({ PageHero }) {
         index="news"
         eyebrow="02 / NEWS"
         title="What’s happening."
-        description="Announcements and updates from our team and ecosystem."
+        description="Product launches, company milestones and updates from our ecosystem."
         stories={news}
         to="/resources/news"
       />
@@ -216,7 +284,7 @@ export function ResourcesLanding({ PageHero }) {
         index="use-cases"
         eyebrow="03 / USE CASES"
         title="Robotics in context."
-        description="A published retail case study alongside infrastructure applications in our development plans."
+        description="A published retail case study and product application briefs for pipeline inspection and manhole monitoring."
         stories={useCases}
         to="/resources/case-studies"
       />
@@ -308,6 +376,16 @@ export function ResourceDetailPage({ PageHero }) {
               </section>
             ))}
             {story.results && <div className="resource-detail__results">{story.results.map((result) => <strong key={result}>{result}</strong>)}</div>}
+            {story.sourceLinks?.length > 0 && (
+              <div className="resource-detail__sources" aria-label="Source pages">
+                <span>Source pages</span>
+                {story.sourceLinks.map((source) => (
+                  <a href={source.url} target="_blank" rel="noreferrer" key={source.url}>
+                    {source.label}<b aria-hidden="true">↗</b>
+                  </a>
+                ))}
+              </div>
+            )}
             <Link className="resource-detail__all-link" to="/resources">Explore all resources <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
