@@ -67,7 +67,7 @@
 
 @media (min-width: 900px) {
   .sector-hero__backdrop img {
-    transform: translateY(clamp(152px, 18vh, 185px));
+    transform: translateY(calc(clamp(152px, 18vh, 185px) + 20px));
     mask-image: linear-gradient(to bottom, transparent 0, transparent 160px, #000 180px);
   }
 }
@@ -141,7 +141,7 @@
 }
 
 .sector-panel__description {
-  max-width: 440px;
+  max-width: 300px;
   margin: 24px 0 26px;
   color: rgba(16, 27, 42, .76);
   font-size: clamp(14px, 1.1vw, 16px);
@@ -263,6 +263,7 @@
     height: auto;
     flex: 0 0 auto;
     background: #fff;
+    margin-top: 20px;
   }
 
   .sector-hero__backdrop img {
@@ -316,7 +317,7 @@
 
   .sector-panel__description,
   .sector-panel--retail .sector-panel__description {
-    max-width: 560px;
+    max-width: 300px;
     margin: 14px auto 20px;
     text-align: center;
   }
@@ -361,6 +362,7 @@
   }
 
   .sector-panel__description {
+    max-width: 250px;
     font-size: 13px;
     line-height: 1.55;
   }
