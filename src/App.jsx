@@ -40,13 +40,19 @@ function RouteMetadata() {
         const pageName = location.pathname.split('/').filter(Boolean).at(-1)?.replaceAll('-', ' ')
             .split(' ').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
         const titles = {
-            '/products/robad': 'RobAd | In-Store Marketing Robot for Retail Brands | Estro Tech', '/products/rob-ad': 'RobAd | In-Store Marketing Robot for Retail Brands | Estro Tech',
-            '/products/robad-lite': 'RobAd Lite | Shelf-Level Marketing Device | Estro Tech', '/products/rob-ad-lite': 'RobAd Lite | Shelf-Level Marketing Device | Estro Tech',
-            '/products/borevue': 'BoreVue | Smart Manhole Monitoring System | Estro Tech',
-            '/products/mamba': 'G Mamba | AI Pipeline Inspection Robot | Estro Tech',
+            '/products/robad': 'RobAd: In-Store Marketing Robot for Retail Brands | Estro', '/products/rob-ad': 'RobAd: In-Store Marketing Robot for Retail Brands | Estro',
+            '/products/robad-lite': 'RobAd Lite: Shelf-Level Marketing Device for Retail | Estro', '/products/rob-ad-lite': 'RobAd Lite: Shelf-Level Marketing Device for Retail | Estro',
+            '/products/borevue': 'BoreVue: Smart Manhole Monitoring System | Estro Tech',
+            '/products/mamba': 'G Mamba: Pipeline Inspection Robot for Sewers | Estro Tech',
             '/about': 'About Estro Tech Robotics | Robotics Startup in Kerala',
-            '/services': 'Robotics and IoT Solutions | Embedded and AI | Estro Tech',
-            '/contact': 'Contact Estro Tech Robotics | Robotics Company in Thrissur',
+            '/services': 'Robotics and IoT Solutions, Embedded and AI Systems | Estro',
+            '/careers': 'Careers in Robotics, AI and IoT | Estro Tech, Thrissur',
+            '/contact': 'Estro Tech Robotics Contact | Robotics Company in Thrissur',
+            '/resources': 'Resources: Blogs, News and Case Studies | Estro Tech',
+            '/resources/blogs': 'Blogs on Retail Robotics and Smart Infrastructure | Estro Tech',
+            '/resources/news': 'News and Milestones | Estro Tech Robotics',
+            '/resources/case-studies': 'Case Studies: RobAd, BoreVue and G Mamba | Estro Tech',
+            '/resources/press-releases': 'Press Releases | Estro Tech Robotics',
             '/404': 'Page Not Found | Estro Tech',
         };
         const knownRoutes = new Set([
@@ -54,22 +60,22 @@ function RouteMetadata() {
             '/products/borevue', '/products/mamba', '/resources', '/resources/blogs', '/resources/news', '/resources/case-studies', '/resources/press-releases',
             '/about', '/services', '/careers', '/contact', '/404',
         ]);
-        document.title = isHome ? 'Robotics Company in Kerala | AI and IoT Solutions | Estro Tech' : (titles[location.pathname] ?? `${knownRoutes.has(location.pathname) ? pageName : 'Page Not Found'} | Estro Tech`);
+        document.title = isHome ? 'Estro Tech: Robotics Company in Kerala, AI and IoT Solutions' : (titles[location.pathname] ?? `${knownRoutes.has(location.pathname) ? pageName : 'Page Not Found'} | Estro Tech`);
         const descriptions = {
-            '/': 'Estro Tech Robotics is a robotics company in Kerala designing intelligent robots and AI and IoT solutions for retail, cities and industry across India.',
-            '/products/robad': 'RobAd is an in-store marketing robot that captures shopper attention at the shelf with light, audio and product motion. Proven in 999+ stores across India.',
-            '/products/robad-lite': 'RobAd Lite is a compact shelf-level marketing device for in-store audio advertising, built for cost-effective retail shelf promotion across many stores.',
-            '/products/borevue': 'BoreVue is a smart manhole monitoring system that tracks underground conditions in real time and alerts your team before drains overflow or flood.',
-            '/products/mamba': 'G Mamba is an AI-powered pipeline inspection robot that delivers 360° visual inspection and mapped defect data, removing the need for manual entry.',
-            '/about': 'Estro Tech Robotics is a robotics startup in Kerala, based at Infopark Thrissur, building intelligent robotics, AI and IoT systems for retail and cities.',
-            '/services': 'Estro Tech delivers end-to-end robotics and IoT solutions, from embedded engineering and AI systems to field deployment, for retail, cities and industry.',
-            '/careers': 'Explore careers and disciplines with our team.',
-            '/contact': 'Contact Estro Tech Robotics, a robotics company in Thrissur at Infopark Koratty. Speak to our team about RobAd, BoreVue, G Mamba or a custom project.',
-            '/resources': 'Explore our blogs, news, case studies and press releases.',
-            '/resources/blogs': 'Read our perspectives and ideas on robotics.',
-            '/resources/news': 'Read our company news and updates.',
-            '/resources/case-studies': 'Explore our use cases.',
-            '/resources/press-releases': 'Read our official announcements.',
+            '/': 'Estro Tech Robotics is a robotics company in Kerala building retail robots and underground infrastructure systems for brands and cities across India.',
+            '/products/robad': 'RobAd is an in-store marketing robot that wins shopper attention at the shelf with light, voice and motion. Running in 999+ stores across 40+ Indian cities.',
+            '/products/robad-lite': 'RobAd Lite is a compact shelf-level marketing device for in-store audio advertising, made for brands running retail shelf promotion across many stores.',
+            '/products/borevue': 'BoreVue is a smart manhole monitoring system that gives city teams live visibility underground and early alerts, before a drain overflows onto the road.',
+            '/products/mamba': 'G Mamba is a pipeline inspection robot that records a full 360° view of the pipe wall and maps every defect, so crews can plan repairs from the surface.',
+            '/about': 'Estro Tech Robotics is a robotics startup in Kerala, based at Infopark Thrissur, building AI and IoT systems for retail brands and city infrastructure.',
+            '/services': 'Custom robotics and IoT solutions from Estro Tech: embedded engineering, AI systems and field deployment for retail, cities and industry, built by one team.',
+            '/careers': 'Build robots that work in stores, drains and pipelines. Explore careers at Estro Tech Robotics, Infopark Thrissur, across robotics, AI, hardware and IoT.',
+            '/contact': 'Estro Tech Robotics contact details: a robotics company in Thrissur at Infopark Koratty. Talk to us about RobAd, BoreVue, G Mamba or a custom project.',
+            '/resources': 'Blogs, news, case studies and press releases from Estro Tech Robotics, on retail robotics, underground infrastructure and what we are building in Kerala.',
+            '/resources/blogs': 'Our team writes on in-store marketing, retail strategy, underground infrastructure and the journey of building a robotics company from Kerala.',
+            '/resources/news': 'Product launches, funding, awards and media features from Estro Tech Robotics, including the launch of BoreVue and G Mamba at Huddle Global 2026.',
+            '/resources/case-studies': 'See how our products perform on site: a RobAd retail case study with measured sales results, plus application briefs for BoreVue and G Mamba.',
+            '/resources/press-releases': 'Official announcements from Estro Tech Robotics, including the launch of BoreVue and G Mamba and our ₹1 crore seed round led by Genrobotics.',
         };
         const description = descriptions[location.pathname] ?? 'Learn more about our robotics and intelligent systems.';
         let meta = document.querySelector('meta[name="description"]');

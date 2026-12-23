@@ -11,7 +11,7 @@ const sectors = [
     number: '01',
     label: 'Sanitation & infrastructure',
     title: 'Sanitation &\nInfrastructure',
-    description: 'We design intelligent robots and connected systems that help cities manage what lies beneath their streets.',
+    description: 'BoreVue and G Mamba give city engineers a clear picture of their manholes and pipelines, so maintenance can be planned instead of rushed.',
     products: [
       { name: 'G Mamba', logo: mambaLogo, route: '/products/mamba' },
       { name: 'BoreVue', logo: boreVueLogo, route: '/products/borevue' },
@@ -22,7 +22,7 @@ const sectors = [
     number: '02',
     label: 'Retail technology',
     title: 'Retail Technology',
-    description: 'We design intelligent robots and connected systems that help brands win at the shelf.',
+    description: 'RobAd and RobAd Lite help brands get noticed at the shelf, where the final buying decision is made.',
     products: [
       { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
       { name: 'RobAd Lite', logo: robadLiteLogo, route: '/products/robad-lite' },
@@ -56,7 +56,7 @@ export function SplitSectorHero() {
   return (
     <section
       className="sector-hero"
-      aria-label="Explore Estro Tech retail and sanitation robotics"
+      aria-label="Estro Tech Robotics, a robotics company in Kerala, with RobAd on a store shelf and BoreVue on a city manhole"
     >
       <picture className="sector-hero__backdrop" aria-hidden="true">
         <source
@@ -66,8 +66,8 @@ export function SplitSectorHero() {
         <img src={`${heroImageBase}estro-hero-1920.jpg`} alt="" fetchPriority="high" decoding="async" />
       </picture>
       <header className="sector-hero__heading">
-        <h1>A robotics company in Kerala, <span>engineering for the real world</span></h1>
-        <p>We design intelligent robots and connected systems that help brands win at the shelf and help cities manage what lies beneath their streets.</p>
+        <h1>A robotics company in Kerala, <span>building for busy aisles and buried pipes</span></h1>
+        <p>We design and manufacture intelligent machines for two places most technology overlooks: the crowded retail shelf and the drainage network under every city street.</p>
       </header>
       {sectors.map((sector) => <SectorPanel sector={sector} key={sector.id} />)}
     </section>
