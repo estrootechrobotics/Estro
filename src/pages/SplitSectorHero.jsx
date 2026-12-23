@@ -66,7 +66,10 @@ export function SplitSectorHero() {
         <img src={`${heroImageBase}estro-hero-1920.jpg`} alt="" fetchPriority="high" decoding="async" />
       </picture>
       <header className="sector-hero__heading">
-        <h1>A robotics company in Kerala, <span>building for busy aisles and buried pipes</span></h1>
+        <h1>
+          <span className="sector-hero__heading-primary">A robotics company in Kerala,</span>
+          <span className="sector-hero__heading-accent">building for busy aisles and buried pipes</span>
+        </h1>
         <p>We design and manufacture intelligent machines for two places most technology overlooks: the crowded retail shelf and the drainage network under every city street.</p>
       </header>
       {sectors.map((sector) => <SectorPanel sector={sector} key={sector.id} />)}
