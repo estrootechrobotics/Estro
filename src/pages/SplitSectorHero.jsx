@@ -3,6 +3,8 @@ import robadLogo from '../../Robad_black.png';
 import robadLiteLogo from '../../robad lite logo.png';
 import mambaLogo from '../../mamba logo.png';
 import boreVueLogo from '../../BOREVUE.png';
+import plantingDesktopImage from '../../Robot Tending a Young Sapling.png';
+import plantingMobileImage from '../../Robot Planting a Sapling in Nature fro mobiles.png';
 import './SplitSectorHero.css';
 
 const sectors = [
@@ -56,23 +58,33 @@ export function SplitSectorHero() {
   return (
     <section
       className="sector-hero"
-      aria-label="Estro Tech Robotics, a robotics company in Kerala, with RobAd on a store shelf and BoreVue on a city manhole"
+      aria-label="Estro Tech Robotics, building practical robots for retail and city infrastructure"
     >
-      <picture className="sector-hero__backdrop" aria-hidden="true">
-        <source
-          srcSet={`${heroImageBase}estro-hero-1280.jpg 1280w, ${heroImageBase}estro-hero-1920.jpg 1920w, ${heroImageBase}estro-hero-2560.jpg 2560w`}
-          sizes="100vw"
-        />
-        <img src={`${heroImageBase}estro-hero-1920.jpg`} alt="" fetchPriority="high" decoding="async" />
-      </picture>
-      <header className="sector-hero__heading">
-        <h1>
-          <span className="sector-hero__heading-primary">A robotics company in Kerala,</span>
-          <span className="sector-hero__heading-accent">building for busy aisles and buried pipes</span>
-        </h1>
-        <p>We design and manufacture intelligent machines for two places most technology overlooks: the crowded retail shelf and the drainage network under every city street.</p>
-      </header>
-      {sectors.map((sector) => <SectorPanel sector={sector} key={sector.id} />)}
+      <section className="sector-hero__intro" aria-label="Estro Tech introduction">
+        <picture className="sector-hero__planting" aria-hidden="true">
+          <source media="(max-width: 700px)" srcSet={plantingMobileImage} />
+          <img src={plantingDesktopImage} alt="" fetchPriority="high" decoding="async" />
+        </picture>
+        <header className="sector-hero__heading">
+          <h1>
+            <span className="sector-hero__heading-primary">A robotics company in Kerala,</span>
+            <span className="sector-hero__heading-accent">building for busy aisles and buried pipes</span>
+          </h1>
+        </header>
+      </section>
+      <section className="sector-hero__worlds" aria-label="Retail and sanitation technology products">
+        <picture className="sector-hero__products-backdrop" aria-hidden="true">
+          <source media="(max-width: 700px)" srcSet={`${heroImageBase}estro-products-mobile.png`} />
+          <source
+            srcSet={`${heroImageBase}estro-hero-1280.jpg 1280w, ${heroImageBase}estro-hero-1920.jpg 1920w, ${heroImageBase}estro-hero-2560.jpg 2560w`}
+            sizes="100vw"
+          />
+          <img src={`${heroImageBase}estro-hero-1920.jpg`} alt="" loading="lazy" decoding="async" />
+        </picture>
+        <div className="sector-hero__panels">
+          {sectors.map((sector) => <SectorPanel sector={sector} key={sector.id} />)}
+        </div>
+      </section>
     </section>
   );
 }
