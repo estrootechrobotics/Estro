@@ -396,26 +396,18 @@
   }
 
   .sector-hero__heading h1 {
-    display: none;
+    display: block;
+    font-size: clamp(30px, 7.5vw, 40px);
+    line-height: 1.06;
   }
 
   .sector-hero__heading p {
-    max-width: 86vw;
-    margin: 0;
-    font-size: 12px;
-    line-height: 1.5;
+    display: none;
   }
 
   .sector-hero__heading-primary,
   .sector-hero__heading-accent {
     white-space: normal;
-  }
-
-  .sector-hero__heading p {
-    max-width: 400px;
-    margin-top: 12px;
-    font-size: 12px;
-    line-height: 1.5;
   }
 
   .sector-hero__worlds {
