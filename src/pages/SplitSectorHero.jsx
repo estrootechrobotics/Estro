@@ -68,9 +68,9 @@ export function SplitSectorHero() {
         <header className="sector-hero__heading">
           <h1>
             <span className="sector-hero__heading-primary">A robotics company in Kerala,</span>
-            <span className="sector-hero__heading-accent">building for busy aisles</span>
-            <span className="sector-hero__heading-accent">and buried pipes</span>
+            <span className="sector-hero__heading-accent">engineering for the real world</span>
           </h1>
+          <p>We design intelligent robots and connected systems that solve real problems for businesses, cities and the people who depend on them.</p>
         </header>
       </section>
       <section className="sector-hero__worlds" aria-label="Retail and sanitation technology products">

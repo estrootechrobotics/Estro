@@ -409,7 +409,6 @@
   .resource-empty-state .section-heading { font-size: 2.65rem; }
 }
 
-
 .not-found-page {
   position: relative;
   min-height: calc(100svh - 88px);

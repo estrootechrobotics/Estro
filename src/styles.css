@@ -2406,3 +2406,107 @@ body,
   .inner-page .inner-hero__content h1 { font-size: clamp(2rem, 6.8vw, 3.2rem); }
   .inner-hero--services .inner-hero__content h1 { font-size: clamp(2rem, 6.8vw, 3.2rem); }
 }
+
+@media (max-width: 800px) {
+  .estro-home .section-heading,
+  .inner-page .section-heading,
+  .product-detail .section-heading {
+    font-size: clamp(2.2rem, 5.2vw, 3.4rem);
+    line-height: 1.04;
+  }
+
+  .product-detail__hero-title {
+    font-size: clamp(2.2rem, 5.8vw, 3.4rem);
+  }
+
+  .not-found-scene__copy h1 {
+    font-size: clamp(2.8rem, 8vw, 4.2rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .estro-home .section-heading,
+  .inner-page .section-heading,
+  .product-detail .section-heading {
+    font-size: clamp(1.85rem, 6.5vw, 2.8rem);
+    line-height: 1.06;
+  }
+
+  .product-detail__hero-title {
+    font-size: clamp(2rem, 7vw, 3.15rem);
+  }
+
+  .not-found-scene__copy h1 {
+    font-size: clamp(2.55rem, 10vw, 4rem);
+  }
+
+  .estro-home .contact-close__faq h3 {
+    font-size: clamp(1.15rem, 5vw, 1.55rem);
+  }
+
+  .estro-home .impact-metric strong {
+    font-size: clamp(2.8rem, 10vw, 4rem);
+  }
+
+  .contact-modal__panel h2 {
+    font-size: clamp(2.25rem, 9vw, 3.25rem);
+    line-height: .98;
+  }
+}
+
+.estro-home .section-heading:not(.section-heading--light),
+.inner-page .section-heading:not(.section-heading--light),
+.products-page .section-heading:not(.section-heading--light) {
+  color: #0f0f0f;
+}
+
+.estro-home .section-heading:not(.section-heading--light) span,
+.inner-page .section-heading:not(.section-heading--light) span,
+.products-page .section-heading:not(.section-heading--light) span {
+  color: var(--electric);
+}
+
+.estro-home .section-heading--light,
+.inner-page .section-heading--light,
+.products-page .section-heading--light {
+  color: #fff;
+}
+
+.estro-home .section-heading--light span,
+.inner-page .section-heading--light span,
+.products-page .section-heading--light span {
+  color: var(--cyan);
+}
+
+.inner-page .display-heading,
+.products-page .display-heading,
+.inner-page .inner-hero__content h1,
+.products-page .product-page-hero__content h1,
+.products-page .product-page-hero__content--with-art .product-page-hero__copy h1 {
+  color: #0f0f0f;
+}
+
+.inner-page .inner-hero__content h1 span,
+.products-page .product-page-hero__content h1 span,
+.products-page .product-page-hero__content--with-art .product-page-hero__copy h1 span {
+  color: var(--electric);
+}
+
+.product-detail .product-detail__context-copy-inner .section-heading {
+  color: #fff;
+}
+
+.expertise-section__intro .section-heading {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.resources-teaser .resource-links {
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .resources-teaser .resource-links {
+    gap: 12px;
+  }
+}

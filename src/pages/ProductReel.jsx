@@ -7,10 +7,10 @@ import mambaCutout from '../assets/images/products/mamba-cutout.png';
 import './ProductReel.css';
 
 const products = [
-  { name: 'RobAd', category: 'RETAIL ROBOTICS', image: robadCutout, alt: 'RobAd in-store marketing robot on a supermarket shelf', href: '/products/robad', description: 'Our in-store marketing robot. It catches a shopper’s eye at the shelf with light, voice and gentle movement.', points: ['Light', 'Voice', 'Motion'] },
-  { name: 'RobAd Lite', category: 'RETAIL ROBOTICS', image: robadLiteCutout, alt: 'RobAd Lite shelf-level marketing device on a retail shelf', href: '/products/robad-lite', description: 'A slim shelf-edge unit that gives your product a voice in every aisle, at a lower cost per store.', points: ['Scheduled messages', 'Light accent', 'Flexible campaigns'] },
-  { name: 'BoreVue', category: 'INFRASTRUCTURE MONITORING', image: borevueCutout, alt: 'BoreVue smart manhole monitoring system on a city street', href: '/products/borevue', description: 'A smart manhole monitoring system that warns your team early, before a choked drain becomes a flooded road.', points: ['Round-the-clock watch', 'Early alerts', 'One dashboard'] },
-  { name: 'G Mamba', category: 'PIPELINE INSPECTION', image: mambaCutout, alt: 'G Mamba pipeline inspection robot inside a sewer pipe', href: '/products/mamba', description: 'A pipeline inspection robot that goes into the pipe so your crew can stay at the surface.', points: ['360° visual inspection', 'Mapped findings', 'Reports engineers can use'] },
+  { name: 'RobAd', category: 'RETAIL ROBOTICS', image: robadCutout, alt: 'RobAd in-store marketing robot on a supermarket shelf', href: '/products/robad', description: 'Each of our products is designed around a specific challenge. RobAd, our in-store marketing robot, draws shoppers to the shelf.', points: ['Shopper detection', 'Focused lighting', 'Audio messaging'] },
+  { name: 'RobAd Lite', category: 'RETAIL ROBOTICS', image: robadLiteCutout, alt: 'RobAd Lite shelf-level marketing device on a retail shelf', href: '/products/robad-lite', description: 'RobAd Lite brings the same idea to large retail rollouts.', points: ['Scheduled messaging', 'Motion-sensitive lighting', 'Flexible campaigns'] },
+  { name: 'BoreVue', category: 'INFRASTRUCTURE MONITORING', image: borevueCutout, alt: 'BoreVue smart manhole monitoring system on a city street', href: '/products/borevue', description: 'BoreVue monitors manholes and drainage networks in real time.', points: ['Continuous monitoring', 'Instant alerts', 'Unified dashboard'] },
+  { name: 'G Mamba', category: 'PIPELINE INSPECTION', image: mambaCutout, alt: 'G Mamba pipeline inspection robot inside a sewer pipe', href: '/products/mamba', description: 'G Mamba inspects underground pipelines while workers stay safely above ground.', points: ['360° visual inspection', 'Laser profiling', 'Mapped findings'] },
 ];
 
 export function ProductReel() {

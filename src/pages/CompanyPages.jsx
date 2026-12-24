@@ -42,7 +42,7 @@ export function AboutPage() {
   ];
   return (
     <main id="main-content" className="inner-page">
-      <PageHero eyebrow="ESTRO TECH / ABOUT US" title="About Estro Tech Robotics" copy="We are an engineering company that builds things to be used, not just shown." />
+      <PageHero eyebrow="ESTRO TECH / ABOUT US" title="About Estro Tech Robotics" copy="An engineering company built on practical innovation." />
       <section className="about-story inner-section">
         <div className="page-shell about-story__grid">
           <div>
@@ -50,9 +50,9 @@ export function AboutPage() {
             <h2 className="section-heading">Where it began</h2>
           </div>
           <div className="about-story__copy">
-            <p>Estro Tech Robotics and Innovations Pvt Ltd is a robotics startup in Kerala, headquartered at Infopark Thrissur. We design and manufacture intelligent systems for modern retail and for public infrastructure, two areas where small failures quickly become everyday problems.</p>
-            <p>Our first product was RobAd, a compact robot that helps a brand stand out on a crowded shelf. It is now running in more than 999 stores across 40+ cities. RobAd taught us a rule we still work by: a product earns its place only when it performs, day after day, in the place it was built for.</p>
-            <p>That lesson pulled us toward harder problems, such as monsoon flooding and the slow, risky work of checking sewer lines by hand. BoreVue and G Mamba came out of that work. Today Estro Tech Robotics is a growing robotics company in India, with mechanical design, electronics, AI and IoT all handled by our own team.</p>
+            <p>Estro Tech Robotics and Innovations Pvt Ltd is a robotics startup in Kerala, headquartered at Infopark Thrissur. We design intelligent systems for modern retail and public infrastructure, solving problems that affect businesses and communities every day.</p>
+            <p>Our journey began with RobAd, a compact in-store robot designed to help brands capture attention at the shelf. Its success, with deployments in more than 999 stores across 40+ cities, proved a principle that still guides us: technology earns its place only when it performs reliably in the real world.</p>
+            <p>That experience led us to larger challenges, from monsoon flooding to hazardous manual sewer inspection. The result was BoreVue and G Mamba. Today, Estro Tech Robotics is a growing robotics company in India, with a team skilled in mechanical design, electronics, AI and IoT.</p>
             <Link className="inline-link" to="/products/robad">Explore our products <span aria-hidden="true">↗</span></Link>
           </div>
         </div>
@@ -73,12 +73,12 @@ export function AboutPage() {
         <article className="about-value">
           <span className="eyebrow"><i /> OUR MISSION</span>
           <h2 className="section-heading">Our mission</h2>
-          <p>To build dependable robotics, AI and IoT systems that help brands reach shoppers and help cities act on problems before they become emergencies.</p>
+          <p>To make public infrastructure safer and smarter, giving cities the insight to act before small problems become public emergencies.</p>
         </article>
         <article className="about-value about-value--vision">
           <span className="eyebrow"><i /> OUR VISION</span>
           <h2 className="section-heading">Our vision</h2>
-          <p>A future where intelligent technology quietly supports daily life: in the stores we visit, on the streets we use and in the networks beneath them.</p>
+          <p>A future where intelligent technology supports everyday life without getting in the way, in the stores we visit, the streets we use and the networks beneath them.</p>
         </article>
       </section>
       <section className="about-story inner-section">
@@ -88,7 +88,7 @@ export function AboutPage() {
             <h2 className="section-heading">Rooted at Infopark Thrissur</h2>
           </div>
           <div className="about-story__copy">
-            <p>Working from Infopark Thrissur in Koratty puts us inside one of Kerala’s busiest technology parks, close to strong engineering talent and about an hour from Kochi, where many of our clients and partners are. For a robotics startup in Kerala, that mix matters. The support of Kerala Startup Mission and Maker Village helped us turn early prototypes into products that ship.</p>
+            <p>Our base at Infopark Thrissur places us within Kerala’s growing technology ecosystem, with access to strong engineering talent and the support of Kerala Startup Mission and Maker Village. Its proximity to Kochi keeps us close to our clients and partners.</p>
           </div>
         </div>
       </section>
@@ -110,7 +110,7 @@ export function AboutPage() {
         <div className="about-support__copy">
           <span className="eyebrow"><i /> RECOGNITION AND SUPPORT</span>
           <h2 className="section-heading">Recognition and support</h2>
-          <p>Estro Tech Robotics is recognised by DPIIT and supported by Kerala Startup Mission, Maker Village, Microsoft for Startups and AWS. In June 2026 we raised a ₹1 crore seed round led by Genrobotics. Our retail work has been recognised by Lulu Digix Start-up, the South India Retail Excellence Awards (SIRE 2026) and the Retailers Association of India’s ReTech.</p>
+          <p>Estro Tech Robotics is recognised by DPIIT and supported by Kerala Startup Mission, Maker Village, Microsoft for Startups and AWS. Our work has been honoured by Lulu Digix Start-up, South India Retail Excellence and the Retailers Association of India’s ReTech.</p>
         </div>
         <ContactButton>Talk with our team</ContactButton>
       </section>
@@ -127,18 +127,18 @@ export function AboutPage() {
 
 export function ServicesPage() {
   const capabilities = [
-    ['Robotics and intelligent systems', 'Machines that move, handle and work reliably in tight, wet or crowded spaces.'],
-    ['Embedded engineering', 'Custom circuit boards and firmware for hardware that has to run on its own in the field, often for months at a time.'],
-    ['IoT and connectivity', 'Connected devices and dashboards that bring field data to the people who need it.'],
-    ['AI systems and machine learning', 'Models that help your team find issues earlier and make better calls.'],
-    ['Computer vision and edge intelligence', 'Visual analysis that keeps working where the network is patchy.'],
-    ['Smart infrastructure', 'Monitoring for drainage, utilities and civic assets, shaped by what we learned building BoreVue.'],
+    ['Robotics and intelligent systems', 'Machines that sense, move and act reliably in real-world environments.'],
+    ['Embedded engineering', 'Custom circuit design, firmware and sensor integration for hardware that must perform independently in the field.'],
+    ['IoT and connectivity', 'Connected devices, gateways and cloud dashboards that turn field data into actionable insight.'],
+    ['AI systems and machine learning', 'Models trained on sensor and camera data to detect issues early and support decisions.'],
+    ['Computer vision and edge intelligence', 'On-device image processing for environments with limited connectivity.'],
+    ['Smart infrastructure', 'Monitoring solutions for drainage, utilities and civic assets, built on the expertise behind BoreVue.'],
   ];
   const steps = [
-    ['Understand', 'We visit your site, study the problem first-hand and agree on clear measures of success.'],
-    ['Engineer', 'Our team designs the hardware, the embedded engineering and the software together, so nothing is bolted on later.'],
-    ['Integrate', 'We connect the new system to the tools, apps and workflows your team already relies on.'],
-    ['Deploy', 'We install it, prove it under real operating conditions and stay with you for ongoing support.'],
+    ['Understand', 'We study the problem on site and define clear measures of success.'],
+    ['Engineer', 'Hardware, software and AI are designed together for a cohesive result.'],
+    ['Integrate', 'We connect the solution with your existing tools and workflows.'],
+    ['Deploy', 'We install, validate on site and provide ongoing support.'],
   ];
   const faqs = [
     { question: 'Do you offer custom robotics and IoT solutions?', answer: 'Yes. Custom robotics and IoT solutions are a core part of our work. We take a project from concept and prototype through to installation and support.' },
@@ -147,20 +147,20 @@ export function ServicesPage() {
   ];
   return (
     <main id="main-content" className="inner-page services-page">
-      <PageHero eyebrow="ESTRO TECH / SERVICES" className="inner-hero--services" title={<>Robotics and IoT solutions,<br />engineered end to end</>} copy="From the first sketch to a working system in the field, under one roof." />
+      <PageHero eyebrow="ESTRO TECH / SERVICES" className="inner-hero--services" title={<>Robotics and IoT solutions,<br />engineered end to end</>} copy="From concept to working system, with one team." />
       <section className="inner-section page-shell services-page__intro">
-        <p>Some problems need a machine that does not exist yet. We design and deliver custom robotics and IoT solutions with a single in-house team that covers mechanical design, electronics, embedded engineering, AI systems and software. You deal with one group of people who understand the whole system, not a chain of vendors.</p>
+        <p>Some challenges call for a system that does not yet exist. Estro Tech designs and delivers custom robotics and IoT solutions through a single team covering mechanical design, electronics, embedded engineering, AI systems and software.</p>
       </section>
       <section className="inner-section page-shell services-page__capabilities" aria-labelledby="services-capabilities-title">
         <span className="eyebrow"><i /> OUR CAPABILITIES</span>
-        <h2 className="section-heading" id="services-capabilities-title">What our team can build for you</h2>
+        <h2 className="section-heading" id="services-capabilities-title">Our capabilities</h2>
         <div className="services-capability-grid">
           {capabilities.map(([title, copy], index) => <article key={title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{title}</h3><p>{copy}</p></article>)}
         </div>
       </section>
       <section className="inner-section page-shell services-page__approach" aria-labelledby="services-approach-title">
         <span className="eyebrow"><i /> OUR APPROACH</span>
-        <h2 className="section-heading" id="services-approach-title">How a project runs</h2>
+        <h2 className="section-heading" id="services-approach-title">Our approach</h2>
         <div className="services-steps">
           {steps.map(([title, copy], index) => <article key={title}><span>{String(index + 1).padStart(2, '0')}</span><h3>{title}</h3><p>{copy}</p></article>)}
         </div>
@@ -168,16 +168,16 @@ export function ServicesPage() {
       <section className="inner-section page-shell services-page__industries">
         <span className="eyebrow"><i /> INDUSTRIES WE SERVE</span>
         <h2 className="section-heading">Industries we serve</h2>
-        <p>We build robotics and IoT solutions for retail and FMCG brands, municipal corporations and smart city bodies, water and sewerage utilities, manufacturers and large institutional campuses. What they share is equipment that has to keep working long after the installation team has left.</p>
+        <p>Retail and FMCG, municipal and smart city bodies, water and sewerage utilities, manufacturing and large institutional campuses.</p>
       </section>
       <section className="inner-section page-shell services-page__proof">
         <span className="eyebrow"><i /> PROVEN IN THE FIELD</span>
         <h2 className="section-heading">Proven in the field</h2>
-        <p>Our own products are the clearest record of what this team delivers. RobAd runs in more than 999 stores, and BoreVue and G Mamba were launched at Huddle Global 2026. Each one went from idea to shipped product inside our workshop at Infopark Thrissur.</p>
+        <p>Our own products demonstrate what our team delivers. RobAd operates in 999+ stores, while BoreVue and G Mamba were launched at Huddle Global 2026.</p>
       </section>
       <section className="inner-section page-shell services-page__start">
         <h2 className="section-heading">Start your project</h2>
-        <p>Tell us what you are trying to solve. We will study it properly and recommend the most practical route, even if that turns out to be smaller than you expected.</p>
+        <p>Share your challenge with our team. We will assess it carefully and recommend the most practical way forward.</p>
         <ContactButton>Start your project</ContactButton>
       </section>
       <section className="about-faq inner-section page-shell" aria-labelledby="services-faq-title">
@@ -202,19 +202,19 @@ export function ContactPage() {
   ];
   return (
     <main id="main-content" className="inner-page">
-      <PageHero eyebrow="ESTRO TECH / CONTACT" title="Contact Estro Tech Robotics" copy="Tell us what you are working on, and we will take it from there." />
+      <PageHero eyebrow="ESTRO TECH / CONTACT" title="Contact Estro Tech Robotics" copy="Let’s talk about what you’re building." />
       <section className="inner-section page-shell contact-page-layout">
         <div className="contact-page-layout__intro">
           <span className="eyebrow"><i /> REACH ESTRO TECH</span>
           <h2 className="section-heading">Estro Tech Robotics contact details</h2>
-          <p className="inner-copy">Planning a retail campaign, looking after a drainage network or exploring an idea that needs new hardware? Send us a few lines and we will put you in touch with the right person on our team.</p>
+          <p className="inner-copy">Whether you are planning a retail campaign, managing a drainage network or exploring a new idea, our team is ready to help. Share a few details and we will connect you with the right specialist.</p>
           <ContactButton>Open enquiry form</ContactButton>
         </div>
         <div className="contact-details">
           <div><span>COMPANY</span><strong>Estro Tech Robotics and Innovations Pvt Ltd</strong></div>
           <a href="mailto:contact@estrotech.in"><span>EMAIL</span><strong>contact@estrotech.in</strong><i aria-hidden="true">↗</i></a>
           <a href="tel:+917306153206"><span>PHONE</span><strong>+91 73061 53206</strong><i aria-hidden="true">↗</i></a>
-          <div><span>OFFICE</span><strong>Infopark Thrissur, Koratty, Thrissur, Kerala, India</strong></div>
+          <div><span>OFFICE</span><strong>Infopark Thrissur, Koratty, Kerala 680308, India</strong></div>
           <div><span>OFFICE HOURS</span><strong>Monday to Saturday</strong></div>
         </div>
       </section>

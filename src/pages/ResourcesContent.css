@@ -1,8 +1,8 @@
-.resources-hub__categories { padding-top: clamp(58px, 7vw, 94px); }
+.resources-hub__categories { padding-top: clamp(70px, 8vw, 112px); }
 .resources-hub__categories .inner-section__heading { margin-bottom: 32px; }
 .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(3.2rem, 5.7vw, 5.6rem); }
-.resources-content-section { padding-block: clamp(62px, 7vw, 96px); border-top: 1px solid #e3ebef; background: #fff; }
-.resource-content-section__heading { display: flex; align-items: end; justify-content: space-between; gap: 42px; margin-bottom: 30px; }
+.resources-content-section { padding-block: clamp(76px, 8vw, 116px); border-top: 1px solid #e3ebef; background: #fff; }
+.resource-content-section__heading { display: flex; align-items: end; justify-content: space-between; gap: 42px; margin-bottom: 40px; }
 .resource-content-section__heading .eyebrow { margin-bottom: 20px; }
 .resource-content-section__heading .section-heading { color: var(--navy); font-size: clamp(2.9rem, 4.6vw, 4.8rem); }
 .resource-content-section__aside { display: flex; max-width: 370px; flex-direction: column; align-items: flex-start; gap: 13px; padding-bottom: 5px; }
@@ -85,7 +85,7 @@
 
 @media (max-width: 640px) {
   .resources-hub__categories .inner-section__heading .section-heading { font-size: clamp(2.75rem, 12vw, 4rem); }
-  .resource-content-section { padding-block: 54px; }
+  .resource-content-section { padding-block: 68px; }
   .resource-content-section__heading, .resource-category-content__heading { display: block; }
   .resource-content-section__heading .eyebrow, .resource-category-content__heading .eyebrow { margin-bottom: 17px; }
   .resource-content-section__heading .section-heading, .resource-category-content__heading .section-heading { font-size: clamp(2.7rem, 11vw, 4rem); }
@@ -95,7 +95,7 @@
   .resource-story-card__body { min-height: 0; padding: 17px; }
   .resource-story-card__body h3 { margin-top: 13px; font-size: 1.25rem; }
   .resource-story-card__actions { margin-top: 12px; }
-  .resource-category-content { padding-block: 56px 74px; }
+  .resource-category-content { padding-block: 68px 88px; }
   .resource-category-content__heading .resource-back-link { margin-top: 17px; }
   .resource-press-note { align-items: flex-start; gap: 14px; padding: 20px 16px; }
   .resource-press-note__index { font-size: 2.5rem; }
