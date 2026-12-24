@@ -75,7 +75,7 @@
 .about-support { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 48px 65px; }
 .about-support > p { max-width: 610px; margin: 0; color: #566d79; font-size: .76rem; line-height: 1.8; }
 .about-support__copy { max-width: 760px; }
-.about-support__copy .section-heading { margin: 12px 0 15px; font-size: clamp(2.7rem, 4.4vw, 4.2rem); }
+.about-support__copy .section-heading { margin: 12px 0 15px; font-size: clamp(2rem, 3.55vw, 3.55rem); }
 .about-support__copy > p { margin: 0; color: #566d79; font-size: .76rem; line-height: 1.8; }
 .about-support .button { flex: 0 0 auto; }
 .about-faq { padding-block: clamp(52px, 7vw, 88px); }
@@ -323,7 +323,7 @@
   .about-support { align-items: flex-start; flex-direction: column; padding-block: 37px 46px; }
   .about-support > p { font-size: .72rem; }
   .about-support__copy > p { font-size: .72rem; }
-  .about-support__copy .section-heading { font-size: 2.5rem; }
+  .about-support__copy .section-heading { font-size: clamp(1.85rem, 8vw, 2.65rem); }
   .services-capability-grid { grid-template-columns: 1fr; }
   .services-capability-grid article { min-height: 0; padding: 20px; }
   .services-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }

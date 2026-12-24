@@ -13,7 +13,7 @@ const sectors = [
     number: '01',
     label: 'Sanitation & infrastructure',
     title: 'Sanitation &\nInfrastructure',
-    description: 'BoreVue and G Mamba give city engineers a clear picture of their manholes and pipelines, so maintenance can be planned instead of rushed.',
+    description: 'BoreVue monitors manholes, while G Mamba inspects pipelines, helping city engineers plan maintenance proactively.',
     products: [
       { name: 'G Mamba', logo: mambaLogo, route: '/products/mamba' },
       { name: 'BoreVue', logo: boreVueLogo, route: '/products/borevue' },
@@ -23,7 +23,7 @@ const sectors = [
     id: 'retail',
     number: '02',
     label: 'Retail technology',
-    title: 'Retail Technology',
+    title: <>Retail<br />Technology</>,
     description: 'RobAd and RobAd Lite help brands get noticed at the shelf, where the final buying decision is made.',
     products: [
       { name: 'RobAd', logo: robadLogo, route: '/products/robad' },
@@ -68,7 +68,8 @@ export function SplitSectorHero() {
         <header className="sector-hero__heading">
           <h1>
             <span className="sector-hero__heading-primary">A robotics company in Kerala,</span>
-            <span className="sector-hero__heading-accent">building for busy aisles and buried pipes</span>
+            <span className="sector-hero__heading-accent">building for busy aisles</span>
+            <span className="sector-hero__heading-accent">and buried pipes</span>
           </h1>
         </header>
       </section>

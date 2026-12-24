@@ -35,7 +35,7 @@
 .sector-hero__heading {
   position: absolute;
   z-index: 1;
-  top: calc(clamp(58px, 8vh, 100px) + 200px);
+  top: calc(clamp(58px, 8vh, 100px) + 100px);
   left: clamp(28px, 7vw, 136px);
   width: min(86%, 1450px);
   pointer-events: none;
@@ -266,7 +266,7 @@
 
 @media (max-width: 1280px) {
   .sector-hero__heading {
-    top: calc(clamp(54px, 8vh, 92px) + 200px);
+    top: calc(clamp(54px, 8vh, 92px) + 100px);
     left: 5%;
     width: 90%;
   }
@@ -339,7 +339,7 @@
   }
 
   .sector-hero__heading {
-    top: calc(clamp(48px, 8vh, 82px) + 200px);
+    top: calc(clamp(48px, 8vh, 82px) + 100px);
     left: 7%;
     width: 86%;
   }
