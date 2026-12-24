@@ -469,6 +469,40 @@
     gap: 6px;
   }
 
+  .sector-panel--sanitation .sector-panel__content {
+    text-align: left;
+  }
+
+  .sector-panel--retail .sector-panel__content {
+    text-align: right;
+  }
+
+  .sector-panel--sanitation .sector-panel__eyebrow {
+    justify-content: flex-start;
+  }
+
+  .sector-panel--retail .sector-panel__eyebrow {
+    justify-content: flex-end;
+  }
+
+  .sector-panel--sanitation .sector-panel__description {
+    margin-inline: 0;
+    text-align: left;
+  }
+
+  .sector-panel--retail .sector-panel__description {
+    margin-left: auto;
+    text-align: right;
+  }
+
+  .sector-panel--sanitation .sector-panel__products {
+    align-items: flex-start;
+  }
+
+  .sector-panel--retail .sector-panel__products {
+    align-items: flex-end;
+  }
+
   .sector-product {
     width: min(124px, 100%);
     min-height: clamp(28px, 8vw, 34px);
